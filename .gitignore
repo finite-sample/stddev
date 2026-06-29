@@ -1,0 +1,7 @@
+# Raw survey data: GSS auto-downloaded; ANES zips dropped in by hand. Not redistributed.
+data/
+
+# OS / Python cruft
+.DS_Store
+__pycache__/
+*.pyc

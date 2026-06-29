@@ -1,0 +1,5 @@
+source,n_cells,base_r13,gain_remove_by_bounce,gain_remove_by_totalvol
+gss,45,0.495,-0.007,0.102
+anes5660,9,0.433,-0.027,0.102
+anes7276,2,0.635,0.034,0.141
+anes0809,2,0.842,0.038,0.08

@@ -1,0 +1,6 @@
+source,covariate,N,noise_lowQ,noise_highQ,low_minus_high,spearman_raw,beta_cov_ctrl_position,beta_position
+gss,education (degree),1272,0.113,-0.131,0.245,-0.219,-0.187,-0.306
+gss,age,1268,0.052,0.019,0.033,-0.049,-0.005,-0.325
+anes7276,education,468,0.255,-0.211,0.466,-0.191,-0.275,-0.251
+anes7276,political interest,469,0.093,-0.135,0.228,-0.086,-0.089,-0.205
+anes7276,political info,466,0.155,-0.149,0.304,-0.128,-0.172,-0.202

@@ -1,0 +1,5 @@
+item,label,k,N,real_reliability,null_reliability,base_r,oos_gain,circular_gain,null_oos_gain
+libcon,Liberal-conservative,0.1,1096,0.342,0.177,0.833,0.04,0.068,0.01
+libcon,Liberal-conservative,0.2,1096,0.342,0.177,0.833,0.057,0.121,0.017
+partyid,Party identification,0.1,1092,0.437,0.46,0.915,0.016,0.036,0.009
+partyid,Party identification,0.2,1092,0.437,0.46,0.915,0.028,0.059,0.022

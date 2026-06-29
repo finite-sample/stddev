@@ -1,0 +1,6 @@
+source,label,window,n_estimates,conc10,null10,excess10,stochastic_share,stochastic_share_top10,genuine_recovery10,genuine_frac10,reliability,true_stab,vol_trait_reliab
+anes5660,ANES 1956-60,~4 yr,9,0.454,0.39,1.16,0.728,0.88,0.018,0.13,0.52,0.827,
+anes7276,ANES 1972-76,~4 yr,2,0.495,0.386,1.272,0.716,0.767,0.022,0.18,0.713,0.881,
+gss,GSS 2006-14,~4 yr/panel,45,0.475,0.378,1.263,0.722,0.787,0.028,0.201,0.592,0.839,0.379
+anes0809,ANES 2008-09,"~1.5 yr, monthly",2,0.601,0.416,1.442,0.692,0.744,0.012,0.162,0.9,0.935,0.15
+pooled,All sources,1 month - 4 yr,58,0.477,0.382,1.254,0.722,0.799,0.025,0.188,0.596,0.842,
