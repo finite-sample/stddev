@@ -1,24 +1,18 @@
-"""figures.py — all figures for 'Standard Deviants'. Run after swing.py.
+"""02_figures.py — all figures for 'Standard Deviants'. Run after 02_diagnostics.py.
 
 One figure set per source unit (gss, anes5660, anes7276, anes0809), written as
 figs/<unit>_fig*.png, plus a single data-free schematic figs/fig0_threepublics.png.
-Reads the tidy record files swing.py writes (tabs/<unit>_results_by_item.csv and
-tabs/<unit>_curves_by_item.csv); raw data for the explainer is loaded through swing's
-own loaders so there is no second copy of the harmonization logic."""
+Reads the record files 02_diagnostics.py writes; raw data for the explainer is loaded through the
+shared loaders in common.py so there is no second copy of the harmonization logic."""
 import os
 import numpy as np, pandas as pd
 from scipy import stats
-import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-import swing
+import common as C
+from common import INK, RED, BLUE, GREEN, OUT, FIGS
 
-plt.rcParams.update({"font.size":11,"axes.spines.top":False,"axes.spines.right":False,
-                     "axes.grid":True,"grid.alpha":0.25,"figure.dpi":140})
-ROOT=os.path.dirname(os.path.abspath(__file__))
-OUT=os.path.join(ROOT,"tabs")
-FIGS=os.path.join(ROOT,"figs"); os.makedirs(FIGS,exist_ok=True)
-INK="#1a1a1a"; RED="#c0392b"; GRAY="#8a8a8a"; BLUE="#2471a3"; GREEN="#27ae60"
+GRAY = "#8a8a8a"   # the schematic/figures use a slightly lighter gray than the palette default
 
 # Per-unit display: source label, explainer anchor item, and the (up to 4) items shown in
 # the elbow panel. Anchors/shows fall back gracefully if an item is absent.
@@ -31,8 +25,8 @@ SHOW={"gss":["polviews","eqwlth","helppoor","natfare"],
 
 # --------------------------------------------------------------------------- data access
 def load_unit_panels(unit):
-    if unit=="gss": return swing.gss_unit()
-    ptag,specs=swing.ANES_UNITS[unit]; df=swing.load_anes(unit)
+    if unit=="gss": return C.gss_unit()
+    ptag,specs=C.ANES_UNITS[unit]; df=C.load_anes(unit)
     return [(ptag,df,specs)] if df is not None else []
 
 def pooled_item(panels,key):
@@ -40,18 +34,18 @@ def pooled_item(panels,key):
     for _tag,df,specs in panels:
         sp=next((x for x in specs if x["key"]==key),None)
         if sp is None: continue
-        Y=swing.extract_waves(df,sp["cols"],sp["lo"],sp["hi"])
+        Y=C.extract_waves(df,sp["cols"],sp["lo"],sp["hi"])
         if Y is not None: mats.append(Y)
     return np.vstack(mats) if mats else None
 
 def load_curves(unit):
     cc=pd.read_csv(f"{OUT}/{unit}_curves_by_item.csv")
-    KS=np.sort(np.asarray(cc["k"].unique())); C={}
+    KS=np.sort(np.asarray(cc["k"].unique())); Cv={}
     for item,g in cc.groupby("item"):
         g=g.sort_values("k")
-        C[item]=dict(real=g["real"].values,null=g["null"].values,disc=g["disc"].values,
-                     pi=g["pi"].iloc[0],base=g["base"].iloc[0])
-    return C,KS
+        Cv[item]=dict(real=g["real"].values,null=g["null"].values,disc=g["disc"].values,
+                      pi=g["pi"].iloc[0],base=g["base"].iloc[0])
+    return Cv,KS
 
 # ------------------------------------------------------------------------- single schematic
 def fig0():
@@ -116,13 +110,13 @@ def fig1(unit,res):
     ax.set_xlim(0.95,max(1.6,g["ex"].max()*1.05)); ax.legend(loc="lower right",fontsize=9,frameon=False); ax.grid(axis="y",visible=False)
     fig.tight_layout(); fig.savefig(f"{FIGS}/{unit}_fig1_excess.png",bbox_inches="tight")
 
-def fig2(unit,res,C,KS):
-    items=[k for k in SHOW.get(unit,[]) if k in C] or list(C.keys())[:4]
+def fig2(unit,res,Cv,KS):
+    items=[k for k in SHOW.get(unit,[]) if k in Cv] or list(Cv.keys())[:4]
     lab=res.groupby("item").agg(label=("label","first"),pts=("pts","first"))
     fig,axes=plt.subplots(1,len(items),figsize=(4*len(items),4.1),sharey=True,squeeze=False)
     axes=axes[0]
     for ax,key in zip(axes,items):
-        d=C[key]; x=KS*100
+        d=Cv[key]; x=KS*100
         ax.plot(x,d["disc"],"^:",color=BLUE,lw=2,ms=5,label=f"true {int(d['pi']*100)}% swinger class")
         ax.plot(x,d["null"],"s--",color=GRAY,lw=2,label="homogeneous noise")
         ax.plot(x,d["real"],"o-",color=RED,lw=2.6,ms=5,label=f"{SOURCE[unit]} data",zorder=3)
@@ -131,7 +125,7 @@ def fig2(unit,res,C,KS):
         ax.set_xlabel("% most volatile removed"); ax.set_ylim(0.30,1.04)
     axes[0].set_ylabel("over-time correlation\nin the remainder")
     axes[0].legend(loc="lower right",fontsize=8.6,frameon=False)
-    fig.suptitle("The elbow test: a real class pins the remainder at r = 1; the data climb smoothly instead",
+    fig.suptitle("The elbow test: the data sit closer to a two-class model than to a homogeneous public",
                  y=1.02,fontsize=12.5,weight="bold")
     fig.tight_layout(); fig.savefig(f"{FIGS}/{unit}_fig2_elbow.png",bbox_inches="tight")
 
@@ -158,12 +152,15 @@ def fig3(unit,res):
 def build_unit(unit):
     rpath=f"{OUT}/{unit}_results_by_item.csv"
     if not os.path.exists(rpath):
-        print(f"[skip] {unit}: run swing.py first ({os.path.basename(rpath)} missing)"); return
-    res=pd.read_csv(rpath); C,KS=load_curves(unit); panels=load_unit_panels(unit)
-    fig1(unit,res); fig2(unit,res,C,KS); fig3(unit,res); fig_explainer(unit,panels,res)
+        print(f"[skip] {unit}: run 02_diagnostics.py first ({os.path.basename(rpath)} missing)"); return
+    res=pd.read_csv(rpath); Cv,KS=load_curves(unit); panels=load_unit_panels(unit)
+    fig1(unit,res); fig2(unit,res,Cv,KS); fig3(unit,res); fig_explainer(unit,panels,res)
     print(f"  {unit}: figures rebuilt")
 
-if __name__=="__main__":
+def main():
     fig0()
     for u in SOURCE: build_unit(u)
     print("all figures rebuilt")
+
+if __name__=="__main__":
+    main()

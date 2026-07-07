@@ -1,0 +1,2 @@
+mean_item_reliability,rho_general,share_person,share_person_x_item,share_sampling,person_share_of_reliable,ceiling_note
+0.386,0.105,0.041,0.345,0.614,0.105,a person covariate can explain at most share_person of total noisiness

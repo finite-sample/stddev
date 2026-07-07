@@ -1,0 +1,7 @@
+target,r2,r2_disattenuated,N,ceiling_share_person
+general person factor (a_hat),0.04,0.105,249,0.041
+item-specific: ideology,0.009,,249,
+item-specific: party id,0.001,,249,
+item-specific: environment,0.024,,249,
+item-specific: health care,0.02,,249,
+item-specific: Iraq sent,0.047,,249,

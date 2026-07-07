@@ -1,0 +1,1006 @@
+source,unit,panel,item,wave,var,code,label,count,kept
+gss,gss,2006-10,polviews,1,polviews_1,1.0,extremely liberal,69,True
+gss,gss,2006-10,polviews,1,polviews_1,2.0,liberal,227,True
+gss,gss,2006-10,polviews,1,polviews_1,3.0,slightly liberal,237,True
+gss,gss,2006-10,polviews,1,polviews_1,4.0,moderate,731,True
+gss,gss,2006-10,polviews,1,polviews_1,5.0,slghtly conservative,283,True
+gss,gss,2006-10,polviews,1,polviews_1,6.0,conservative,310,True
+gss,gss,2006-10,polviews,1,polviews_1,7.0,extrmly conservative,74,True
+gss,gss,2006-10,polviews,2,polviews_2,1.0,extremely liberal,51,True
+gss,gss,2006-10,polviews,2,polviews_2,2.0,liberal,199,True
+gss,gss,2006-10,polviews,2,polviews_2,3.0,slightly liberal,181,True
+gss,gss,2006-10,polviews,2,polviews_2,4.0,moderate,575,True
+gss,gss,2006-10,polviews,2,polviews_2,5.0,slghtly conservative,227,True
+gss,gss,2006-10,polviews,2,polviews_2,6.0,conservative,208,True
+gss,gss,2006-10,polviews,2,polviews_2,7.0,extrmly conservative,52,True
+gss,gss,2006-10,polviews,3,polviews_3,1.0,extremely liberal,48,True
+gss,gss,2006-10,polviews,3,polviews_3,2.0,liberal,146,True
+gss,gss,2006-10,polviews,3,polviews_3,3.0,slightly liberal,156,True
+gss,gss,2006-10,polviews,3,polviews_3,4.0,moderate,449,True
+gss,gss,2006-10,polviews,3,polviews_3,5.0,slghtly conservative,177,True
+gss,gss,2006-10,polviews,3,polviews_3,6.0,conservative,219,True
+gss,gss,2006-10,polviews,3,polviews_3,7.0,extrmly conservative,48,True
+gss,gss,2006-10,partyid,1,partyid_1,0.0,strong democrat,304,True
+gss,gss,2006-10,partyid,1,partyid_1,1.0,not str democrat,320,True
+gss,gss,2006-10,partyid,1,partyid_1,2.0,"ind,near dem",246,True
+gss,gss,2006-10,partyid,1,partyid_1,3.0,independent,418,True
+gss,gss,2006-10,partyid,1,partyid_1,4.0,"ind,near rep",136,True
+gss,gss,2006-10,partyid,1,partyid_1,5.0,not str republican,314,True
+gss,gss,2006-10,partyid,1,partyid_1,6.0,strong republican,215,True
+gss,gss,2006-10,partyid,1,partyid_1,7.0,other party,35,False
+gss,gss,2006-10,partyid,2,partyid_2,0.0,strong democrat,286,True
+gss,gss,2006-10,partyid,2,partyid_2,1.0,not str democrat,278,True
+gss,gss,2006-10,partyid,2,partyid_2,2.0,"ind,near dem",178,True
+gss,gss,2006-10,partyid,2,partyid_2,3.0,independent,232,True
+gss,gss,2006-10,partyid,2,partyid_2,4.0,"ind,near rep",139,True
+gss,gss,2006-10,partyid,2,partyid_2,5.0,not str republican,209,True
+gss,gss,2006-10,partyid,2,partyid_2,6.0,strong republican,183,True
+gss,gss,2006-10,partyid,2,partyid_2,7.0,other party,26,False
+gss,gss,2006-10,partyid,3,partyid_3,0.0,strong democrat,217,True
+gss,gss,2006-10,partyid,3,partyid_3,1.0,not str democrat,222,True
+gss,gss,2006-10,partyid,3,partyid_3,2.0,"ind,near dem",162,True
+gss,gss,2006-10,partyid,3,partyid_3,3.0,independent,183,True
+gss,gss,2006-10,partyid,3,partyid_3,4.0,"ind,near rep",134,True
+gss,gss,2006-10,partyid,3,partyid_3,5.0,not str republican,161,True
+gss,gss,2006-10,partyid,3,partyid_3,6.0,strong republican,157,True
+gss,gss,2006-10,partyid,3,partyid_3,7.0,other party,29,False
+gss,gss,2006-10,eqwlth,1,eqwlth_1,1.0,govt reduce diff,284,True
+gss,gss,2006-10,eqwlth,1,eqwlth_1,2.0,,127,True
+gss,gss,2006-10,eqwlth,1,eqwlth_1,3.0,,211,True
+gss,gss,2006-10,eqwlth,1,eqwlth_1,4.0,,271,True
+gss,gss,2006-10,eqwlth,1,eqwlth_1,5.0,,163,True
+gss,gss,2006-10,eqwlth,1,eqwlth_1,6.0,,99,True
+gss,gss,2006-10,eqwlth,1,eqwlth_1,7.0,no govt action,155,True
+gss,gss,2006-10,eqwlth,2,eqwlth_2,1.0,govt reduce diff,206,True
+gss,gss,2006-10,eqwlth,2,eqwlth_2,2.0,,114,True
+gss,gss,2006-10,eqwlth,2,eqwlth_2,3.0,,182,True
+gss,gss,2006-10,eqwlth,2,eqwlth_2,4.0,,198,True
+gss,gss,2006-10,eqwlth,2,eqwlth_2,5.0,,121,True
+gss,gss,2006-10,eqwlth,2,eqwlth_2,6.0,,83,True
+gss,gss,2006-10,eqwlth,2,eqwlth_2,7.0,no govt action,107,True
+gss,gss,2006-10,eqwlth,3,eqwlth_3,1.0,govt reduce diff,149,True
+gss,gss,2006-10,eqwlth,3,eqwlth_3,2.0,,55,True
+gss,gss,2006-10,eqwlth,3,eqwlth_3,3.0,,130,True
+gss,gss,2006-10,eqwlth,3,eqwlth_3,4.0,,160,True
+gss,gss,2006-10,eqwlth,3,eqwlth_3,5.0,,122,True
+gss,gss,2006-10,eqwlth,3,eqwlth_3,6.0,,73,True
+gss,gss,2006-10,eqwlth,3,eqwlth_3,7.0,no govt action,147,True
+gss,gss,2006-10,helppoor,1,helppoor_1,1.0,govt action,245,True
+gss,gss,2006-10,helppoor,1,helppoor_1,2.0,,130,True
+gss,gss,2006-10,helppoor,1,helppoor_1,3.0,agree with both,621,True
+gss,gss,2006-10,helppoor,1,helppoor_1,4.0,,173,True
+gss,gss,2006-10,helppoor,1,helppoor_1,5.0,people help selves,137,True
+gss,gss,2006-10,helppoor,2,helppoor_2,1.0,govt action,184,True
+gss,gss,2006-10,helppoor,2,helppoor_2,2.0,,115,True
+gss,gss,2006-10,helppoor,2,helppoor_2,3.0,agree with both,458,True
+gss,gss,2006-10,helppoor,2,helppoor_2,4.0,,141,True
+gss,gss,2006-10,helppoor,2,helppoor_2,5.0,people help selves,103,True
+gss,gss,2006-10,helppoor,3,helppoor_3,1.0,govt action,135,True
+gss,gss,2006-10,helppoor,3,helppoor_3,2.0,,80,True
+gss,gss,2006-10,helppoor,3,helppoor_3,3.0,agree with both,347,True
+gss,gss,2006-10,helppoor,3,helppoor_3,4.0,,129,True
+gss,gss,2006-10,helppoor,3,helppoor_3,5.0,people help selves,118,True
+gss,gss,2006-10,helpnot,1,helpnot_1,1.0,govt do more,224,True
+gss,gss,2006-10,helpnot,1,helpnot_1,2.0,,127,True
+gss,gss,2006-10,helpnot,1,helpnot_1,3.0,agree with both,587,True
+gss,gss,2006-10,helpnot,1,helpnot_1,4.0,,190,True
+gss,gss,2006-10,helpnot,1,helpnot_1,5.0,govt does too much,164,True
+gss,gss,2006-10,helpnot,2,helpnot_2,1.0,govt do more,157,True
+gss,gss,2006-10,helpnot,2,helpnot_2,2.0,,116,True
+gss,gss,2006-10,helpnot,2,helpnot_2,3.0,agree with both,457,True
+gss,gss,2006-10,helpnot,2,helpnot_2,4.0,,123,True
+gss,gss,2006-10,helpnot,2,helpnot_2,5.0,govt does too much,130,True
+gss,gss,2006-10,helpnot,3,helpnot_3,1.0,govt do more,123,True
+gss,gss,2006-10,helpnot,3,helpnot_3,2.0,,86,True
+gss,gss,2006-10,helpnot,3,helpnot_3,3.0,agree with both,330,True
+gss,gss,2006-10,helpnot,3,helpnot_3,4.0,,111,True
+gss,gss,2006-10,helpnot,3,helpnot_3,5.0,govt does too much,158,True
+gss,gss,2006-10,helpblk,1,helpblk_1,1.0,govt help blks,145,True
+gss,gss,2006-10,helpblk,1,helpblk_1,2.0,,91,True
+gss,gss,2006-10,helpblk,1,helpblk_1,3.0,agree with both,440,True
+gss,gss,2006-10,helpblk,1,helpblk_1,4.0,,238,True
+gss,gss,2006-10,helpblk,1,helpblk_1,5.0,no special treatment,386,True
+gss,gss,2006-10,helpblk,2,helpblk_2,1.0,govt help blks,93,True
+gss,gss,2006-10,helpblk,2,helpblk_2,2.0,,88,True
+gss,gss,2006-10,helpblk,2,helpblk_2,3.0,agree with both,337,True
+gss,gss,2006-10,helpblk,2,helpblk_2,4.0,,196,True
+gss,gss,2006-10,helpblk,2,helpblk_2,5.0,no special treatment,275,True
+gss,gss,2006-10,helpblk,3,helpblk_3,1.0,govt help blks,69,True
+gss,gss,2006-10,helpblk,3,helpblk_3,2.0,,53,True
+gss,gss,2006-10,helpblk,3,helpblk_3,3.0,agree with both,261,True
+gss,gss,2006-10,helpblk,3,helpblk_3,4.0,,163,True
+gss,gss,2006-10,helpblk,3,helpblk_3,5.0,no special treatment,257,True
+gss,gss,2006-10,natfare,1,natfare_1,1.0,too little,259,True
+gss,gss,2006-10,natfare,1,natfare_1,2.0,about right,352,True
+gss,gss,2006-10,natfare,1,natfare_1,3.0,too much,357,True
+gss,gss,2006-10,natfare,2,natfare_2,1.0,too little,172,True
+gss,gss,2006-10,natfare,2,natfare_2,2.0,about right,303,True
+gss,gss,2006-10,natfare,2,natfare_2,3.0,too much,272,True
+gss,gss,2006-10,natfare,3,natfare_3,1.0,too little,123,True
+gss,gss,2006-10,natfare,3,natfare_3,2.0,about right,241,True
+gss,gss,2006-10,natfare,3,natfare_3,3.0,too much,258,True
+gss,gss,2006-10,natheal,1,natheal_1,1.0,too little,729,True
+gss,gss,2006-10,natheal,1,natheal_1,2.0,about right,194,True
+gss,gss,2006-10,natheal,1,natheal_1,3.0,too much,50,True
+gss,gss,2006-10,natheal,2,natheal_2,1.0,too little,607,True
+gss,gss,2006-10,natheal,2,natheal_2,2.0,about right,137,True
+gss,gss,2006-10,natheal,2,natheal_2,3.0,too much,25,True
+gss,gss,2006-10,natheal,3,natheal_3,1.0,too little,370,True
+gss,gss,2006-10,natheal,3,natheal_3,2.0,about right,160,True
+gss,gss,2006-10,natheal,3,natheal_3,3.0,too much,91,True
+gss,gss,2006-10,nateduc,1,nateduc_1,1.0,too little,734,True
+gss,gss,2006-10,nateduc,1,nateduc_1,2.0,about right,203,True
+gss,gss,2006-10,nateduc,1,nateduc_1,3.0,too much,45,True
+gss,gss,2006-10,nateduc,2,nateduc_2,1.0,too little,570,True
+gss,gss,2006-10,nateduc,2,nateduc_2,2.0,about right,164,True
+gss,gss,2006-10,nateduc,2,nateduc_2,3.0,too much,33,True
+gss,gss,2006-10,nateduc,3,nateduc_3,1.0,too little,484,True
+gss,gss,2006-10,nateduc,3,nateduc_3,2.0,about right,111,True
+gss,gss,2006-10,nateduc,3,nateduc_3,3.0,too much,36,True
+gss,gss,2006-10,natenvir,1,natenvir_1,1.0,too little,670,True
+gss,gss,2006-10,natenvir,1,natenvir_1,2.0,about right,246,True
+gss,gss,2006-10,natenvir,1,natenvir_1,3.0,too much,51,True
+gss,gss,2006-10,natenvir,2,natenvir_2,1.0,too little,524,True
+gss,gss,2006-10,natenvir,2,natenvir_2,2.0,about right,180,True
+gss,gss,2006-10,natenvir,2,natenvir_2,3.0,too much,51,True
+gss,gss,2006-10,natenvir,3,natenvir_3,1.0,too little,356,True
+gss,gss,2006-10,natenvir,3,natenvir_3,2.0,about right,209,True
+gss,gss,2006-10,natenvir,3,natenvir_3,3.0,too much,62,True
+gss,gss,2006-10,natcrime,1,natcrime_1,1.0,too little,612,True
+gss,gss,2006-10,natcrime,1,natcrime_1,2.0,about right,305,True
+gss,gss,2006-10,natcrime,1,natcrime_1,3.0,too much,59,True
+gss,gss,2006-10,natcrime,2,natcrime_2,1.0,too little,453,True
+gss,gss,2006-10,natcrime,2,natcrime_2,2.0,about right,265,True
+gss,gss,2006-10,natcrime,2,natcrime_2,3.0,too much,36,True
+gss,gss,2006-10,natcrime,3,natcrime_3,1.0,too little,376,True
+gss,gss,2006-10,natcrime,3,natcrime_3,2.0,about right,213,True
+gss,gss,2006-10,natcrime,3,natcrime_3,3.0,too much,37,True
+gss,gss,2006-10,natrace,1,natrace_1,1.0,too little,352,True
+gss,gss,2006-10,natrace,1,natrace_1,2.0,about right,402,True
+gss,gss,2006-10,natrace,1,natrace_1,3.0,too much,147,True
+gss,gss,2006-10,natrace,2,natrace_2,1.0,too little,253,True
+gss,gss,2006-10,natrace,2,natrace_2,2.0,about right,357,True
+gss,gss,2006-10,natrace,2,natrace_2,3.0,too much,85,True
+gss,gss,2006-10,natrace,3,natrace_3,1.0,too little,189,True
+gss,gss,2006-10,natrace,3,natrace_3,2.0,about right,320,True
+gss,gss,2006-10,natrace,3,natrace_3,3.0,too much,74,True
+gss,gss,2006-10,abany,1,abany_1,1.0,yes,528,True
+gss,gss,2006-10,abany,1,abany_1,2.0,no,796,True
+gss,gss,2006-10,abany,2,abany_2,1.0,yes,426,True
+gss,gss,2006-10,abany,2,abany_2,2.0,no,598,True
+gss,gss,2006-10,abany,3,abany_3,1.0,yes,345,True
+gss,gss,2006-10,abany,3,abany_3,2.0,no,496,True
+gss,gss,2006-10,cappun,1,cappun_1,1.0,favor,1267,True
+gss,gss,2006-10,cappun,1,cappun_1,2.0,oppose,606,True
+gss,gss,2006-10,cappun,2,cappun_2,1.0,favor,974,True
+gss,gss,2006-10,cappun,2,cappun_2,2.0,oppose,478,True
+gss,gss,2006-10,cappun,3,cappun_3,1.0,favor,844,True
+gss,gss,2006-10,cappun,3,cappun_3,2.0,oppose,368,True
+gss,gss,2006-10,gunlaw,1,gunlaw_1,1.0,favor,1063,True
+gss,gss,2006-10,gunlaw,1,gunlaw_1,2.0,oppose,274,True
+gss,gss,2006-10,gunlaw,2,gunlaw_2,1.0,favor,809,True
+gss,gss,2006-10,gunlaw,2,gunlaw_2,2.0,oppose,225,True
+gss,gss,2006-10,gunlaw,3,gunlaw_3,1.0,favor,649,True
+gss,gss,2006-10,gunlaw,3,gunlaw_3,2.0,oppose,210,True
+gss,gss,2008-12,polviews,1,polviews_1,1.0,EXTREMELY LIBERAL,69,True
+gss,gss,2008-12,polviews,1,polviews_1,2.0,liberal,240,True
+gss,gss,2008-12,polviews,1,polviews_1,3.0,SLIGHTLY LIBERAL,221,True
+gss,gss,2008-12,polviews,1,polviews_1,4.0,moderate,740,True
+gss,gss,2008-12,polviews,1,polviews_1,5.0,SLGHTLY CONSERVATIVE,268,True
+gss,gss,2008-12,polviews,1,polviews_1,6.0,conservative,327,True
+gss,gss,2008-12,polviews,1,polviews_1,7.0,EXTRMLY CONSERVATIVE,68,True
+gss,gss,2008-12,polviews,2,polviews_2,1.0,EXTREMELY LIBERAL,52,True
+gss,gss,2008-12,polviews,2,polviews_2,2.0,liberal,188,True
+gss,gss,2008-12,polviews,2,polviews_2,3.0,SLIGHTLY LIBERAL,203,True
+gss,gss,2008-12,polviews,2,polviews_2,4.0,moderate,551,True
+gss,gss,2008-12,polviews,2,polviews_2,5.0,SLGHTLY CONSERVATIVE,235,True
+gss,gss,2008-12,polviews,2,polviews_2,6.0,conservative,244,True
+gss,gss,2008-12,polviews,2,polviews_2,7.0,EXTRMLY CONSERVATIVE,63,True
+gss,gss,2008-12,polviews,3,polviews_3,1.0,EXTREMELY LIBERAL,44,True
+gss,gss,2008-12,polviews,3,polviews_3,2.0,liberal,142,True
+gss,gss,2008-12,polviews,3,polviews_3,3.0,SLIGHTLY LIBERAL,159,True
+gss,gss,2008-12,polviews,3,polviews_3,4.0,moderate,475,True
+gss,gss,2008-12,polviews,3,polviews_3,5.0,SLGHTLY CONSERVATIVE,190,True
+gss,gss,2008-12,polviews,3,polviews_3,6.0,conservative,194,True
+gss,gss,2008-12,polviews,3,polviews_3,7.0,EXTRMLY CONSERVATIVE,52,True
+gss,gss,2008-12,partyid,1,partyid_1,0.0,STRONG DEMOCRAT,390,True
+gss,gss,2008-12,partyid,1,partyid_1,1.0,NOT STR DEMOCRAT,331,True
+gss,gss,2008-12,partyid,1,partyid_1,2.0,"IND,NEAR DEM",262,True
+gss,gss,2008-12,partyid,1,partyid_1,3.0,independent,322,True
+gss,gss,2008-12,partyid,1,partyid_1,4.0,"IND,NEAR REP",162,True
+gss,gss,2008-12,partyid,1,partyid_1,5.0,NOT STR REPUBLICAN,303,True
+gss,gss,2008-12,partyid,1,partyid_1,6.0,STRONG REPUBLICAN,202,True
+gss,gss,2008-12,partyid,1,partyid_1,7.0,OTHER PARTY,38,False
+gss,gss,2008-12,partyid,2,partyid_2,0.0,STRONG DEMOCRAT,284,True
+gss,gss,2008-12,partyid,2,partyid_2,1.0,NOT STR DEMOCRAT,275,True
+gss,gss,2008-12,partyid,2,partyid_2,2.0,"IND,NEAR DEM",209,True
+gss,gss,2008-12,partyid,2,partyid_2,3.0,independent,252,True
+gss,gss,2008-12,partyid,2,partyid_2,4.0,"IND,NEAR REP",153,True
+gss,gss,2008-12,partyid,2,partyid_2,5.0,NOT STR REPUBLICAN,214,True
+gss,gss,2008-12,partyid,2,partyid_2,6.0,STRONG REPUBLICAN,154,True
+gss,gss,2008-12,partyid,2,partyid_2,7.0,OTHER PARTY,34,False
+gss,gss,2008-12,partyid,3,partyid_3,0.0,STRONG DEMOCRAT,238,True
+gss,gss,2008-12,partyid,3,partyid_3,1.0,NOT STR DEMOCRAT,230,True
+gss,gss,2008-12,partyid,3,partyid_3,2.0,"IND,NEAR DEM",154,True
+gss,gss,2008-12,partyid,3,partyid_3,3.0,independent,200,True
+gss,gss,2008-12,partyid,3,partyid_3,4.0,"IND,NEAR REP",134,True
+gss,gss,2008-12,partyid,3,partyid_3,5.0,NOT STR REPUBLICAN,170,True
+gss,gss,2008-12,partyid,3,partyid_3,6.0,STRONG REPUBLICAN,138,True
+gss,gss,2008-12,partyid,3,partyid_3,7.0,OTHER PARTY,23,False
+gss,gss,2008-12,eqwlth,1,eqwlth_1,1.0,GOVT REDUCE DIFF,319,True
+gss,gss,2008-12,eqwlth,1,eqwlth_1,2.0,,116,True
+gss,gss,2008-12,eqwlth,1,eqwlth_1,3.0,,234,True
+gss,gss,2008-12,eqwlth,1,eqwlth_1,4.0,,240,True
+gss,gss,2008-12,eqwlth,1,eqwlth_1,5.0,,178,True
+gss,gss,2008-12,eqwlth,1,eqwlth_1,6.0,,93,True
+gss,gss,2008-12,eqwlth,1,eqwlth_1,7.0,NO GOVT ACTION,169,True
+gss,gss,2008-12,eqwlth,2,eqwlth_2,1.0,GOVT REDUCE DIFF,175,True
+gss,gss,2008-12,eqwlth,2,eqwlth_2,2.0,,85,True
+gss,gss,2008-12,eqwlth,2,eqwlth_2,3.0,,166,True
+gss,gss,2008-12,eqwlth,2,eqwlth_2,4.0,,198,True
+gss,gss,2008-12,eqwlth,2,eqwlth_2,5.0,,155,True
+gss,gss,2008-12,eqwlth,2,eqwlth_2,6.0,,87,True
+gss,gss,2008-12,eqwlth,2,eqwlth_2,7.0,NO GOVT ACTION,184,True
+gss,gss,2008-12,eqwlth,3,eqwlth_3,1.0,GOVT REDUCE DIFF,181,True
+gss,gss,2008-12,eqwlth,3,eqwlth_3,2.0,,94,True
+gss,gss,2008-12,eqwlth,3,eqwlth_3,3.0,,139,True
+gss,gss,2008-12,eqwlth,3,eqwlth_3,4.0,,154,True
+gss,gss,2008-12,eqwlth,3,eqwlth_3,5.0,,91,True
+gss,gss,2008-12,eqwlth,3,eqwlth_3,6.0,,64,True
+gss,gss,2008-12,eqwlth,3,eqwlth_3,7.0,NO GOVT ACTION,142,True
+gss,gss,2008-12,helppoor,1,helppoor_1,1.0,GOVT ACTION,267,True
+gss,gss,2008-12,helppoor,1,helppoor_1,2.0,,168,True
+gss,gss,2008-12,helppoor,1,helppoor_1,3.0,AGREE WITH BOTH,568,True
+gss,gss,2008-12,helppoor,1,helppoor_1,4.0,,187,True
+gss,gss,2008-12,helppoor,1,helppoor_1,5.0,PEOPLE HELP SELVES,143,True
+gss,gss,2008-12,helppoor,2,helppoor_2,1.0,GOVT ACTION,176,True
+gss,gss,2008-12,helppoor,2,helppoor_2,2.0,,116,True
+gss,gss,2008-12,helppoor,2,helppoor_2,3.0,AGREE WITH BOTH,440,True
+gss,gss,2008-12,helppoor,2,helppoor_2,4.0,,157,True
+gss,gss,2008-12,helppoor,2,helppoor_2,5.0,PEOPLE HELP SELVES,148,True
+gss,gss,2008-12,helppoor,3,helppoor_3,1.0,GOVT ACTION,115,True
+gss,gss,2008-12,helppoor,3,helppoor_3,2.0,,98,True
+gss,gss,2008-12,helppoor,3,helppoor_3,3.0,AGREE WITH BOTH,374,True
+gss,gss,2008-12,helppoor,3,helppoor_3,4.0,,136,True
+gss,gss,2008-12,helppoor,3,helppoor_3,5.0,PEOPLE HELP SELVES,120,True
+gss,gss,2008-12,helpnot,1,helpnot_1,1.0,GOVT DO MORE,226,True
+gss,gss,2008-12,helpnot,1,helpnot_1,2.0,,174,True
+gss,gss,2008-12,helpnot,1,helpnot_1,3.0,AGREE WITH BOTH,539,True
+gss,gss,2008-12,helpnot,1,helpnot_1,4.0,,175,True
+gss,gss,2008-12,helpnot,1,helpnot_1,5.0,GOVT DOES TOO MUCH,194,True
+gss,gss,2008-12,helpnot,2,helpnot_2,1.0,GOVT DO MORE,135,True
+gss,gss,2008-12,helpnot,2,helpnot_2,2.0,,117,True
+gss,gss,2008-12,helpnot,2,helpnot_2,3.0,AGREE WITH BOTH,409,True
+gss,gss,2008-12,helpnot,2,helpnot_2,4.0,,149,True
+gss,gss,2008-12,helpnot,2,helpnot_2,5.0,GOVT DOES TOO MUCH,207,True
+gss,gss,2008-12,helpnot,3,helpnot_3,1.0,GOVT DO MORE,116,True
+gss,gss,2008-12,helpnot,3,helpnot_3,2.0,,92,True
+gss,gss,2008-12,helpnot,3,helpnot_3,3.0,AGREE WITH BOTH,357,True
+gss,gss,2008-12,helpnot,3,helpnot_3,4.0,,131,True
+gss,gss,2008-12,helpnot,3,helpnot_3,5.0,GOVT DOES TOO MUCH,153,True
+gss,gss,2008-12,helpblk,1,helpblk_1,1.0,GOVT HELP BLKS,125,True
+gss,gss,2008-12,helpblk,1,helpblk_1,2.0,,107,True
+gss,gss,2008-12,helpblk,1,helpblk_1,3.0,AGREE WITH BOTH,440,True
+gss,gss,2008-12,helpblk,1,helpblk_1,4.0,,253,True
+gss,gss,2008-12,helpblk,1,helpblk_1,5.0,NO SPECIAL TREATMENT,383,True
+gss,gss,2008-12,helpblk,2,helpblk_2,1.0,GOVT HELP BLKS,77,True
+gss,gss,2008-12,helpblk,2,helpblk_2,2.0,,82,True
+gss,gss,2008-12,helpblk,2,helpblk_2,3.0,AGREE WITH BOTH,349,True
+gss,gss,2008-12,helpblk,2,helpblk_2,4.0,,192,True
+gss,gss,2008-12,helpblk,2,helpblk_2,5.0,NO SPECIAL TREATMENT,325,True
+gss,gss,2008-12,helpblk,3,helpblk_3,1.0,GOVT HELP BLKS,63,True
+gss,gss,2008-12,helpblk,3,helpblk_3,2.0,,61,True
+gss,gss,2008-12,helpblk,3,helpblk_3,3.0,AGREE WITH BOTH,267,True
+gss,gss,2008-12,helpblk,3,helpblk_3,4.0,,184,True
+gss,gss,2008-12,helpblk,3,helpblk_3,5.0,NO SPECIAL TREATMENT,271,True
+gss,gss,2008-12,natfare,1,natfare_1,1.0,TOO LITTLE,251,True
+gss,gss,2008-12,natfare,1,natfare_1,2.0,ABOUT RIGHT,349,True
+gss,gss,2008-12,natfare,1,natfare_1,3.0,TOO MUCH,355,True
+gss,gss,2008-12,natfare,2,natfare_2,1.0,TOO LITTLE,160,True
+gss,gss,2008-12,natfare,2,natfare_2,2.0,ABOUT RIGHT,277,True
+gss,gss,2008-12,natfare,2,natfare_2,3.0,TOO MUCH,309,True
+gss,gss,2008-12,natfare,3,natfare_3,1.0,TOO LITTLE,121,True
+gss,gss,2008-12,natfare,3,natfare_3,2.0,ABOUT RIGHT,213,True
+gss,gss,2008-12,natfare,3,natfare_3,3.0,TOO MUCH,264,True
+gss,gss,2008-12,natheal,1,natheal_1,1.0,TOO LITTLE,749,True
+gss,gss,2008-12,natheal,1,natheal_1,2.0,ABOUT RIGHT,177,True
+gss,gss,2008-12,natheal,1,natheal_1,3.0,TOO MUCH,47,True
+gss,gss,2008-12,natheal,2,natheal_2,1.0,TOO LITTLE,456,True
+gss,gss,2008-12,natheal,2,natheal_2,2.0,ABOUT RIGHT,193,True
+gss,gss,2008-12,natheal,2,natheal_2,3.0,TOO MUCH,99,True
+gss,gss,2008-12,natheal,3,natheal_3,1.0,TOO LITTLE,392,True
+gss,gss,2008-12,natheal,3,natheal_3,2.0,ABOUT RIGHT,154,True
+gss,gss,2008-12,natheal,3,natheal_3,3.0,TOO MUCH,62,True
+gss,gss,2008-12,nateduc,1,nateduc_1,1.0,TOO LITTLE,707,True
+gss,gss,2008-12,nateduc,1,nateduc_1,2.0,ABOUT RIGHT,232,True
+gss,gss,2008-12,nateduc,1,nateduc_1,3.0,TOO MUCH,54,True
+gss,gss,2008-12,nateduc,2,nateduc_2,1.0,TOO LITTLE,558,True
+gss,gss,2008-12,nateduc,2,nateduc_2,2.0,ABOUT RIGHT,154,True
+gss,gss,2008-12,nateduc,2,nateduc_2,3.0,TOO MUCH,49,True
+gss,gss,2008-12,nateduc,3,nateduc_3,1.0,TOO LITTLE,458,True
+gss,gss,2008-12,nateduc,3,nateduc_3,2.0,ABOUT RIGHT,129,True
+gss,gss,2008-12,nateduc,3,nateduc_3,3.0,TOO MUCH,29,True
+gss,gss,2008-12,natenvir,1,natenvir_1,1.0,TOO LITTLE,659,True
+gss,gss,2008-12,natenvir,1,natenvir_1,2.0,ABOUT RIGHT,236,True
+gss,gss,2008-12,natenvir,1,natenvir_1,3.0,TOO MUCH,81,True
+gss,gss,2008-12,natenvir,2,natenvir_2,1.0,TOO LITTLE,426,True
+gss,gss,2008-12,natenvir,2,natenvir_2,2.0,ABOUT RIGHT,271,True
+gss,gss,2008-12,natenvir,2,natenvir_2,3.0,TOO MUCH,60,True
+gss,gss,2008-12,natenvir,3,natenvir_3,1.0,TOO LITTLE,348,True
+gss,gss,2008-12,natenvir,3,natenvir_3,2.0,ABOUT RIGHT,219,True
+gss,gss,2008-12,natenvir,3,natenvir_3,3.0,TOO MUCH,48,True
+gss,gss,2008-12,natcrime,1,natcrime_1,1.0,TOO LITTLE,601,True
+gss,gss,2008-12,natcrime,1,natcrime_1,2.0,ABOUT RIGHT,296,True
+gss,gss,2008-12,natcrime,1,natcrime_1,3.0,TOO MUCH,68,True
+gss,gss,2008-12,natcrime,2,natcrime_2,1.0,TOO LITTLE,441,True
+gss,gss,2008-12,natcrime,2,natcrime_2,2.0,ABOUT RIGHT,263,True
+gss,gss,2008-12,natcrime,2,natcrime_2,3.0,TOO MUCH,45,True
+gss,gss,2008-12,natcrime,3,natcrime_3,1.0,TOO LITTLE,345,True
+gss,gss,2008-12,natcrime,3,natcrime_3,2.0,ABOUT RIGHT,218,True
+gss,gss,2008-12,natcrime,3,natcrime_3,3.0,TOO MUCH,41,True
+gss,gss,2008-12,natrace,1,natrace_1,1.0,TOO LITTLE,350,True
+gss,gss,2008-12,natrace,1,natrace_1,2.0,ABOUT RIGHT,420,True
+gss,gss,2008-12,natrace,1,natrace_1,3.0,TOO MUCH,111,True
+gss,gss,2008-12,natrace,2,natrace_2,1.0,TOO LITTLE,215,True
+gss,gss,2008-12,natrace,2,natrace_2,2.0,ABOUT RIGHT,387,True
+gss,gss,2008-12,natrace,2,natrace_2,3.0,TOO MUCH,95,True
+gss,gss,2008-12,natrace,3,natrace_3,1.0,TOO LITTLE,197,True
+gss,gss,2008-12,natrace,3,natrace_3,2.0,ABOUT RIGHT,282,True
+gss,gss,2008-12,natrace,3,natrace_3,3.0,TOO MUCH,83,True
+gss,gss,2008-12,abany,1,abany_1,1.0,yes,550,True
+gss,gss,2008-12,abany,1,abany_1,2.0,no,748,True
+gss,gss,2008-12,abany,2,abany_2,1.0,yes,415,True
+gss,gss,2008-12,abany,2,abany_2,2.0,no,618,True
+gss,gss,2008-12,abany,3,abany_3,1.0,yes,378,True
+gss,gss,2008-12,abany,3,abany_3,2.0,no,461,True
+gss,gss,2008-12,cappun,1,cappun_1,1.0,favor,1263,True
+gss,gss,2008-12,cappun,1,cappun_1,2.0,oppose,639,True
+gss,gss,2008-12,cappun,2,cappun_2,1.0,favor,1030,True
+gss,gss,2008-12,cappun,2,cappun_2,2.0,oppose,472,True
+gss,gss,2008-12,cappun,3,cappun_3,1.0,favor,788,True
+gss,gss,2008-12,cappun,3,cappun_3,2.0,oppose,442,True
+gss,gss,2008-12,gunlaw,1,gunlaw_1,1.0,favor,1050,True
+gss,gss,2008-12,gunlaw,1,gunlaw_1,2.0,oppose,283,True
+gss,gss,2008-12,gunlaw,2,gunlaw_2,1.0,favor,804,True
+gss,gss,2008-12,gunlaw,2,gunlaw_2,2.0,oppose,260,True
+gss,gss,2008-12,gunlaw,3,gunlaw_3,1.0,favor,670,True
+gss,gss,2008-12,gunlaw,3,gunlaw_3,2.0,oppose,190,True
+gss,gss,2010-14,polviews,1,polviews_1,1.0,EXTREMELY LIBERAL,76,True
+gss,gss,2010-14,polviews,1,polviews_1,2.0,liberal,259,True
+gss,gss,2010-14,polviews,1,polviews_1,3.0,SLIGHTLY LIBERAL,232,True
+gss,gss,2010-14,polviews,1,polviews_1,4.0,moderate,746,True
+gss,gss,2010-14,polviews,1,polviews_1,5.0,SLGHTLY CONSERVATIVE,265,True
+gss,gss,2010-14,polviews,1,polviews_1,6.0,conservative,315,True
+gss,gss,2010-14,polviews,1,polviews_1,7.0,EXTRMLY CONSERVATIVE,80,True
+gss,gss,2010-14,polviews,2,polviews_2,1.0,EXTREMELY LIBERAL,54,True
+gss,gss,2010-14,polviews,2,polviews_2,2.0,liberal,212,True
+gss,gss,2010-14,polviews,2,polviews_2,3.0,SLIGHTLY LIBERAL,153,True
+gss,gss,2010-14,polviews,2,polviews_2,4.0,moderate,567,True
+gss,gss,2010-14,polviews,2,polviews_2,5.0,SLGHTLY CONSERVATIVE,216,True
+gss,gss,2010-14,polviews,2,polviews_2,6.0,conservative,235,True
+gss,gss,2010-14,polviews,2,polviews_2,7.0,EXTRMLY CONSERVATIVE,73,True
+gss,gss,2010-14,polviews,3,polviews_3,1.0,EXTREMELY LIBERAL,46,True
+gss,gss,2010-14,polviews,3,polviews_3,2.0,liberal,180,True
+gss,gss,2010-14,polviews,3,polviews_3,3.0,SLIGHTLY LIBERAL,165,True
+gss,gss,2010-14,polviews,3,polviews_3,4.0,moderate,469,True
+gss,gss,2010-14,polviews,3,polviews_3,5.0,SLGHTLY CONSERVATIVE,161,True
+gss,gss,2010-14,polviews,3,polviews_3,6.0,conservative,207,True
+gss,gss,2010-14,polviews,3,polviews_3,7.0,EXTRMLY CONSERVATIVE,46,True
+gss,gss,2010-14,partyid,1,partyid_1,0.0,STRONG DEMOCRAT,348,True
+gss,gss,2010-14,partyid,1,partyid_1,1.0,NOT STR DEMOCRAT,348,True
+gss,gss,2010-14,partyid,1,partyid_1,2.0,"IND,NEAR DEM",265,True
+gss,gss,2010-14,partyid,1,partyid_1,3.0,independent,360,True
+gss,gss,2010-14,partyid,1,partyid_1,4.0,"IND,NEAR REP",197,True
+gss,gss,2010-14,partyid,1,partyid_1,5.0,NOT STR REPUBLICAN,277,True
+gss,gss,2010-14,partyid,1,partyid_1,6.0,STRONG REPUBLICAN,184,True
+gss,gss,2010-14,partyid,1,partyid_1,7.0,OTHER PARTY,49,False
+gss,gss,2010-14,partyid,2,partyid_2,0.0,STRONG DEMOCRAT,267,True
+gss,gss,2010-14,partyid,2,partyid_2,1.0,NOT STR DEMOCRAT,287,True
+gss,gss,2010-14,partyid,2,partyid_2,2.0,"IND,NEAR DEM",192,True
+gss,gss,2010-14,partyid,2,partyid_2,3.0,independent,250,True
+gss,gss,2010-14,partyid,2,partyid_2,4.0,"IND,NEAR REP",144,True
+gss,gss,2010-14,partyid,2,partyid_2,5.0,NOT STR REPUBLICAN,209,True
+gss,gss,2010-14,partyid,2,partyid_2,6.0,STRONG REPUBLICAN,159,True
+gss,gss,2010-14,partyid,2,partyid_2,7.0,OTHER PARTY,36,False
+gss,gss,2010-14,partyid,3,partyid_3,0.0,STRONG DEMOCRAT,224,True
+gss,gss,2010-14,partyid,3,partyid_3,1.0,NOT STR DEMOCRAT,243,True
+gss,gss,2010-14,partyid,3,partyid_3,2.0,"IND,NEAR DEM",164,True
+gss,gss,2010-14,partyid,3,partyid_3,3.0,independent,191,True
+gss,gss,2010-14,partyid,3,partyid_3,4.0,"IND,NEAR REP",146,True
+gss,gss,2010-14,partyid,3,partyid_3,5.0,NOT STR REPUBLICAN,173,True
+gss,gss,2010-14,partyid,3,partyid_3,6.0,STRONG REPUBLICAN,124,True
+gss,gss,2010-14,partyid,3,partyid_3,7.0,OTHER PARTY,32,False
+gss,gss,2010-14,eqwlth,1,eqwlth_1,1.0,GOVT REDUCE DIFF,244,True
+gss,gss,2010-14,eqwlth,1,eqwlth_1,2.0,,106,True
+gss,gss,2010-14,eqwlth,1,eqwlth_1,3.0,,219,True
+gss,gss,2010-14,eqwlth,1,eqwlth_1,4.0,,249,True
+gss,gss,2010-14,eqwlth,1,eqwlth_1,5.0,,215,True
+gss,gss,2010-14,eqwlth,1,eqwlth_1,6.0,,99,True
+gss,gss,2010-14,eqwlth,1,eqwlth_1,7.0,NO GOVT ACTION,227,True
+gss,gss,2010-14,eqwlth,2,eqwlth_2,1.0,GOVT REDUCE DIFF,224,True
+gss,gss,2010-14,eqwlth,2,eqwlth_2,2.0,,118,True
+gss,gss,2010-14,eqwlth,2,eqwlth_2,3.0,,167,True
+gss,gss,2010-14,eqwlth,2,eqwlth_2,4.0,,183,True
+gss,gss,2010-14,eqwlth,2,eqwlth_2,5.0,,107,True
+gss,gss,2010-14,eqwlth,2,eqwlth_2,6.0,,77,True
+gss,gss,2010-14,eqwlth,2,eqwlth_2,7.0,NO GOVT ACTION,163,True
+gss,gss,2010-14,eqwlth,3,eqwlth_3,1.0,GOVT REDUCE DIFF,237,True
+gss,gss,2010-14,eqwlth,3,eqwlth_3,2.0,,139,True
+gss,gss,2010-14,eqwlth,3,eqwlth_3,3.0,,229,True
+gss,gss,2010-14,eqwlth,3,eqwlth_3,4.0,,235,True
+gss,gss,2010-14,eqwlth,3,eqwlth_3,5.0,,161,True
+gss,gss,2010-14,eqwlth,3,eqwlth_3,6.0,,101,True
+gss,gss,2010-14,eqwlth,3,eqwlth_3,7.0,NO GOVT ACTION,193,True
+gss,gss,2010-14,helppoor,1,helppoor_1,1.0,GOVT ACTION,226,True
+gss,gss,2010-14,helppoor,1,helppoor_1,2.0,,151,True
+gss,gss,2010-14,helppoor,1,helppoor_1,3.0,AGREE WITH BOTH,597,True
+gss,gss,2010-14,helppoor,1,helppoor_1,4.0,,198,True
+gss,gss,2010-14,helppoor,1,helppoor_1,5.0,PEOPLE HELP SELVES,168,True
+gss,gss,2010-14,helppoor,2,helppoor_2,1.0,GOVT ACTION,154,True
+gss,gss,2010-14,helppoor,2,helppoor_2,2.0,,146,True
+gss,gss,2010-14,helppoor,2,helppoor_2,3.0,AGREE WITH BOTH,444,True
+gss,gss,2010-14,helppoor,2,helppoor_2,4.0,,157,True
+gss,gss,2010-14,helppoor,2,helppoor_2,5.0,PEOPLE HELP SELVES,129,True
+gss,gss,2010-14,helppoor,3,helppoor_3,1.0,GOVT ACTION,134,True
+gss,gss,2010-14,helppoor,3,helppoor_3,2.0,,113,True
+gss,gss,2010-14,helppoor,3,helppoor_3,3.0,AGREE WITH BOTH,373,True
+gss,gss,2010-14,helppoor,3,helppoor_3,4.0,,129,True
+gss,gss,2010-14,helppoor,3,helppoor_3,5.0,PEOPLE HELP SELVES,112,True
+gss,gss,2010-14,helpnot,1,helpnot_1,1.0,GOVT DO MORE,205,True
+gss,gss,2010-14,helpnot,1,helpnot_1,2.0,,165,True
+gss,gss,2010-14,helpnot,1,helpnot_1,3.0,AGREE WITH BOTH,498,True
+gss,gss,2010-14,helpnot,1,helpnot_1,4.0,,189,True
+gss,gss,2010-14,helpnot,1,helpnot_1,5.0,GOVT DOES TOO MUCH,257,True
+gss,gss,2010-14,helpnot,2,helpnot_2,1.0,GOVT DO MORE,147,True
+gss,gss,2010-14,helpnot,2,helpnot_2,2.0,,123,True
+gss,gss,2010-14,helpnot,2,helpnot_2,3.0,AGREE WITH BOTH,385,True
+gss,gss,2010-14,helpnot,2,helpnot_2,4.0,,164,True
+gss,gss,2010-14,helpnot,2,helpnot_2,5.0,GOVT DOES TOO MUCH,195,True
+gss,gss,2010-14,helpnot,3,helpnot_3,1.0,GOVT DO MORE,110,True
+gss,gss,2010-14,helpnot,3,helpnot_3,2.0,,119,True
+gss,gss,2010-14,helpnot,3,helpnot_3,3.0,AGREE WITH BOTH,321,True
+gss,gss,2010-14,helpnot,3,helpnot_3,4.0,,132,True
+gss,gss,2010-14,helpnot,3,helpnot_3,5.0,GOVT DOES TOO MUCH,191,True
+gss,gss,2010-14,helpblk,1,helpblk_1,1.0,GOVT HELP BLKS,124,True
+gss,gss,2010-14,helpblk,1,helpblk_1,2.0,,115,True
+gss,gss,2010-14,helpblk,1,helpblk_1,3.0,AGREE WITH BOTH,405,True
+gss,gss,2010-14,helpblk,1,helpblk_1,4.0,,266,True
+gss,gss,2010-14,helpblk,1,helpblk_1,5.0,NO SPECIAL TREATMENT,412,True
+gss,gss,2010-14,helpblk,2,helpblk_2,1.0,GOVT HELP BLKS,85,True
+gss,gss,2010-14,helpblk,2,helpblk_2,2.0,,80,True
+gss,gss,2010-14,helpblk,2,helpblk_2,3.0,AGREE WITH BOTH,323,True
+gss,gss,2010-14,helpblk,2,helpblk_2,4.0,,192,True
+gss,gss,2010-14,helpblk,2,helpblk_2,5.0,NO SPECIAL TREATMENT,335,True
+gss,gss,2010-14,helpblk,3,helpblk_3,1.0,GOVT HELP BLKS,64,True
+gss,gss,2010-14,helpblk,3,helpblk_3,2.0,,97,True
+gss,gss,2010-14,helpblk,3,helpblk_3,3.0,AGREE WITH BOTH,257,True
+gss,gss,2010-14,helpblk,3,helpblk_3,4.0,,182,True
+gss,gss,2010-14,helpblk,3,helpblk_3,5.0,NO SPECIAL TREATMENT,269,True
+gss,gss,2010-14,natfare,1,natfare_1,1.0,TOO LITTLE,234,True
+gss,gss,2010-14,natfare,1,natfare_1,2.0,ABOUT RIGHT,338,True
+gss,gss,2010-14,natfare,1,natfare_1,3.0,TOO MUCH,408,True
+gss,gss,2010-14,natfare,2,natfare_2,1.0,TOO LITTLE,156,True
+gss,gss,2010-14,natfare,2,natfare_2,2.0,ABOUT RIGHT,246,True
+gss,gss,2010-14,natfare,2,natfare_2,3.0,TOO MUCH,345,True
+gss,gss,2010-14,natfare,3,natfare_3,1.0,TOO LITTLE,121,True
+gss,gss,2010-14,natfare,3,natfare_3,2.0,ABOUT RIGHT,219,True
+gss,gss,2010-14,natfare,3,natfare_3,3.0,TOO MUCH,288,True
+gss,gss,2010-14,natheal,1,natheal_1,1.0,TOO LITTLE,597,True
+gss,gss,2010-14,natheal,1,natheal_1,2.0,ABOUT RIGHT,234,True
+gss,gss,2010-14,natheal,1,natheal_1,3.0,TOO MUCH,157,True
+gss,gss,2010-14,natheal,2,natheal_2,1.0,TOO LITTLE,487,True
+gss,gss,2010-14,natheal,2,natheal_2,2.0,ABOUT RIGHT,175,True
+gss,gss,2010-14,natheal,2,natheal_2,3.0,TOO MUCH,91,True
+gss,gss,2010-14,natheal,3,natheal_3,1.0,TOO LITTLE,377,True
+gss,gss,2010-14,natheal,3,natheal_3,2.0,ABOUT RIGHT,172,True
+gss,gss,2010-14,natheal,3,natheal_3,3.0,TOO MUCH,84,True
+gss,gss,2010-14,nateduc,1,nateduc_1,1.0,TOO LITTLE,721,True
+gss,gss,2010-14,nateduc,1,nateduc_1,2.0,ABOUT RIGHT,226,True
+gss,gss,2010-14,nateduc,1,nateduc_1,3.0,TOO MUCH,53,True
+gss,gss,2010-14,nateduc,2,nateduc_2,1.0,TOO LITTLE,538,True
+gss,gss,2010-14,nateduc,2,nateduc_2,2.0,ABOUT RIGHT,152,True
+gss,gss,2010-14,nateduc,2,nateduc_2,3.0,TOO MUCH,68,True
+gss,gss,2010-14,nateduc,3,nateduc_3,1.0,TOO LITTLE,446,True
+gss,gss,2010-14,nateduc,3,nateduc_3,2.0,ABOUT RIGHT,146,True
+gss,gss,2010-14,nateduc,3,nateduc_3,3.0,TOO MUCH,47,True
+gss,gss,2010-14,natenvir,1,natenvir_1,1.0,TOO LITTLE,557,True
+gss,gss,2010-14,natenvir,1,natenvir_1,2.0,ABOUT RIGHT,297,True
+gss,gss,2010-14,natenvir,1,natenvir_1,3.0,TOO MUCH,122,True
+gss,gss,2010-14,natenvir,2,natenvir_2,1.0,TOO LITTLE,432,True
+gss,gss,2010-14,natenvir,2,natenvir_2,2.0,ABOUT RIGHT,224,True
+gss,gss,2010-14,natenvir,2,natenvir_2,3.0,TOO MUCH,95,True
+gss,gss,2010-14,natenvir,3,natenvir_3,1.0,TOO LITTLE,384,True
+gss,gss,2010-14,natenvir,3,natenvir_3,2.0,ABOUT RIGHT,180,True
+gss,gss,2010-14,natenvir,3,natenvir_3,3.0,TOO MUCH,69,True
+gss,gss,2010-14,natcrime,1,natcrime_1,1.0,TOO LITTLE,581,True
+gss,gss,2010-14,natcrime,1,natcrime_1,2.0,ABOUT RIGHT,328,True
+gss,gss,2010-14,natcrime,1,natcrime_1,3.0,TOO MUCH,71,True
+gss,gss,2010-14,natcrime,2,natcrime_2,1.0,TOO LITTLE,417,True
+gss,gss,2010-14,natcrime,2,natcrime_2,2.0,ABOUT RIGHT,266,True
+gss,gss,2010-14,natcrime,2,natcrime_2,3.0,TOO MUCH,61,True
+gss,gss,2010-14,natcrime,3,natcrime_3,1.0,TOO LITTLE,347,True
+gss,gss,2010-14,natcrime,3,natcrime_3,2.0,ABOUT RIGHT,230,True
+gss,gss,2010-14,natcrime,3,natcrime_3,3.0,TOO MUCH,49,True
+gss,gss,2010-14,natrace,1,natrace_1,1.0,TOO LITTLE,306,True
+gss,gss,2010-14,natrace,1,natrace_1,2.0,ABOUT RIGHT,439,True
+gss,gss,2010-14,natrace,1,natrace_1,3.0,TOO MUCH,154,True
+gss,gss,2010-14,natrace,2,natrace_2,1.0,TOO LITTLE,220,True
+gss,gss,2010-14,natrace,2,natrace_2,2.0,ABOUT RIGHT,343,True
+gss,gss,2010-14,natrace,2,natrace_2,3.0,TOO MUCH,129,True
+gss,gss,2010-14,natrace,3,natrace_3,1.0,TOO LITTLE,203,True
+gss,gss,2010-14,natrace,3,natrace_3,2.0,ABOUT RIGHT,291,True
+gss,gss,2010-14,natrace,3,natrace_3,3.0,TOO MUCH,102,True
+gss,gss,2010-14,abany,1,abany_1,1.0,yes,537,True
+gss,gss,2010-14,abany,1,abany_1,2.0,no,693,True
+gss,gss,2010-14,abany,2,abany_2,1.0,yes,453,True
+gss,gss,2010-14,abany,2,abany_2,2.0,no,489,True
+gss,gss,2010-14,abany,3,abany_3,1.0,yes,389,True
+gss,gss,2010-14,abany,3,abany_3,2.0,no,400,True
+gss,gss,2010-14,cappun,1,cappun_1,1.0,favor,1297,True
+gss,gss,2010-14,cappun,1,cappun_1,2.0,oppose,624,True
+gss,gss,2010-14,cappun,2,cappun_2,1.0,favor,973,True
+gss,gss,2010-14,cappun,2,cappun_2,2.0,oppose,491,True
+gss,gss,2010-14,cappun,3,cappun_3,1.0,favor,789,True
+gss,gss,2010-14,cappun,3,cappun_3,2.0,oppose,449,True
+gss,gss,2010-14,gunlaw,1,gunlaw_1,1.0,favor,947,True
+gss,gss,2010-14,gunlaw,1,gunlaw_1,2.0,oppose,324,True
+gss,gss,2010-14,gunlaw,2,gunlaw_2,1.0,favor,704,True
+gss,gss,2010-14,gunlaw,2,gunlaw_2,2.0,oppose,256,True
+gss,gss,2010-14,gunlaw,3,gunlaw_3,1.0,favor,594,True
+gss,gss,2010-14,gunlaw,3,gunlaw_3,2.0,oppose,211,True
+anes,anes5660,1956-60,guar_employ,1,V560032,0.0,0. NO OPINION,86,False
+anes,anes5660,1956-60,guar_employ,1,V560032,1.0,1. AGREE STRONGLY,530,True
+anes,anes5660,1956-60,guar_employ,1,V560032,2.0,2. AGREE BUT NOT VERY STRONGLY,159,True
+anes,anes5660,1956-60,guar_employ,1,V560032,3.0,"3. NOT SURE, IT DEPENDS",93,True
+anes,anes5660,1956-60,guar_employ,1,V560032,4.0,4. DISAGREE BUT NOT VERY STRONGLY,146,True
+anes,anes5660,1956-60,guar_employ,1,V560032,5.0,5. DISAGREE STRONGLY,204,True
+anes,anes5660,1956-60,guar_employ,1,V560032,8.0,8. DK,16,False
+anes,anes5660,1956-60,guar_employ,1,V560032,9.0,9. NA,280,False
+anes,anes5660,1956-60,guar_employ,2,V580321,1.0,1. AGREE STRONGLY,597,True
+anes,anes5660,1956-60,guar_employ,2,V580321,2.0,2. AGREE BUT NOT VERY STRONGLY,172,True
+anes,anes5660,1956-60,guar_employ,2,V580321,3.0,3. NOT SURE,95,True
+anes,anes5660,1956-60,guar_employ,2,V580321,4.0,4. DISAGREE BUT NOT VERY STRONGLY,143,True
+anes,anes5660,1956-60,guar_employ,2,V580321,5.0,5. DISAGREE STRONGLY,261,True
+anes,anes5660,1956-60,guar_employ,2,V580321,7.0,7. NO OPINION,115,False
+anes,anes5660,1956-60,guar_employ,2,V580321,8.0,8. DK,18,False
+anes,anes5660,1956-60,guar_employ,2,V580321,9.0,9. NA,113,False
+anes,anes5660,1956-60,guar_employ,3,V600620,0.0,0. NO OPINION,117,False
+anes,anes5660,1956-60,guar_employ,3,V600620,1.0,1. AGREE STRONGLY,683,True
+anes,anes5660,1956-60,guar_employ,3,V600620,2.0,2. AGREE BUT NOT VERY STRONGLY,178,True
+anes,anes5660,1956-60,guar_employ,3,V600620,3.0,3. NOT SURE,106,True
+anes,anes5660,1956-60,guar_employ,3,V600620,4.0,4. DISAGREE BUT NOT VERY STRONGLY,106,True
+anes,anes5660,1956-60,guar_employ,3,V600620,5.0,5. DISAGREE STRONGLY,232,True
+anes,anes5660,1956-60,guar_employ,3,V600620,8.0,8. DK,16,False
+anes,anes5660,1956-60,guar_employ,3,V600620,9.0,9. NA,76,False
+anes,anes5660,1956-60,isolationism,1,V560035,0.0,0. NO OPINION,123,False
+anes,anes5660,1956-60,isolationism,1,V560035,1.0,1. AGREE STRONGLY,178,True
+anes,anes5660,1956-60,isolationism,1,V560035,2.0,2. AGREE BUT NOT VERY STRONGLY,107,True
+anes,anes5660,1956-60,isolationism,1,V560035,3.0,"3. NOT SURE, IT DEPENDS",63,True
+anes,anes5660,1956-60,isolationism,1,V560035,4.0,4. DISAGREE BUT NOT VERY STRONGLY,187,True
+anes,anes5660,1956-60,isolationism,1,V560035,5.0,5. DISAGREE STRONGLY,565,True
+anes,anes5660,1956-60,isolationism,1,V560035,8.0,8. DK,10,False
+anes,anes5660,1956-60,isolationism,1,V560035,9.0,9. NA,281,False
+anes,anes5660,1956-60,isolationism,2,V580323,1.0,1. AGREE STRONGLY,206,True
+anes,anes5660,1956-60,isolationism,2,V580323,2.0,2. AGREE BUT NOT VERY STRONGLY,104,True
+anes,anes5660,1956-60,isolationism,2,V580323,3.0,3. NOT SURE,101,True
+anes,anes5660,1956-60,isolationism,2,V580323,4.0,4. DISAGREE BUT NOT VERY STRONGLY,214,True
+anes,anes5660,1956-60,isolationism,2,V580323,5.0,5. DISAGREE STRONGLY,627,True
+anes,anes5660,1956-60,isolationism,2,V580323,7.0,7. NO OPINION,143,False
+anes,anes5660,1956-60,isolationism,2,V580323,8.0,8. DK,6,False
+anes,anes5660,1956-60,isolationism,2,V580323,9.0,9. NA,113,False
+anes,anes5660,1956-60,isolationism,3,V600622,0.0,0. NO OPINION,129,False
+anes,anes5660,1956-60,isolationism,3,V600622,1.0,1. AGREE STRONGLY,193,True
+anes,anes5660,1956-60,isolationism,3,V600622,2.0,2. AGREE BUT NOT VERY STRONGLY,93,True
+anes,anes5660,1956-60,isolationism,3,V600622,3.0,3. NOT SURE,82,True
+anes,anes5660,1956-60,isolationism,3,V600622,4.0,4. DISAGREE BUT NOT VERY STRONGLY,144,True
+anes,anes5660,1956-60,isolationism,3,V600622,5.0,5. DISAGREE STRONGLY,784,True
+anes,anes5660,1956-60,isolationism,3,V600622,8.0,8. DK,13,False
+anes,anes5660,1956-60,isolationism,3,V600622,9.0,9. NA,76,False
+anes,anes5660,1956-60,aid_education,1,V560053,0.0,0. NO OPINION,85,False
+anes,anes5660,1956-60,aid_education,1,V560053,1.0,1. AGREE STRONGLY,594,True
+anes,anes5660,1956-60,aid_education,1,V560053,2.0,2. AGREE BUT NOT VERY STRONGLY,244,True
+anes,anes5660,1956-60,aid_education,1,V560053,3.0,"3. NOT SURE, IT DEPENDS",116,True
+anes,anes5660,1956-60,aid_education,1,V560053,4.0,4. DISAGREE BUT NOT VERY STRONGLY,66,True
+anes,anes5660,1956-60,aid_education,1,V560053,5.0,5. DISAGREE STRONGLY,118,True
+anes,anes5660,1956-60,aid_education,1,V560053,8.0,8. DK,10,False
+anes,anes5660,1956-60,aid_education,1,V560053,9.0,9. NA,281,False
+anes,anes5660,1956-60,aid_education,2,V580325,1.0,1. AGREE STRONGLY,643,True
+anes,anes5660,1956-60,aid_education,2,V580325,2.0,2. AGREE BUT NOT VERY STRONGLY,242,True
+anes,anes5660,1956-60,aid_education,2,V580325,3.0,3. NOT SURE,105,True
+anes,anes5660,1956-60,aid_education,2,V580325,4.0,4. DISAGREE BUT NOT VERY STRONGLY,101,True
+anes,anes5660,1956-60,aid_education,2,V580325,5.0,5. DISAGREE STRONGLY,186,True
+anes,anes5660,1956-60,aid_education,2,V580325,7.0,7. NO OPINION,114,False
+anes,anes5660,1956-60,aid_education,2,V580325,8.0,8. DK,11,False
+anes,anes5660,1956-60,aid_education,2,V580325,9.0,9. NA,112,False
+anes,anes5660,1956-60,aid_education,3,V600624,0.0,0. NO OPINION,114,False
+anes,anes5660,1956-60,aid_education,3,V600624,1.0,1. AGREE STRONGLY,554,True
+anes,anes5660,1956-60,aid_education,3,V600624,2.0,2. AGREE BUT NOT VERY STRONGLY,267,True
+anes,anes5660,1956-60,aid_education,3,V600624,3.0,3. NOT SURE,152,True
+anes,anes5660,1956-60,aid_education,3,V600624,4.0,4. DISAGREE BUT NOT VERY STRONGLY,109,True
+anes,anes5660,1956-60,aid_education,3,V600624,5.0,5. DISAGREE STRONGLY,221,True
+anes,anes5660,1956-60,aid_education,3,V600624,8.0,8. DK,15,False
+anes,anes5660,1956-60,aid_education,3,V600624,9.0,9. NA,82,False
+anes,anes5660,1956-60,foreign_aid,1,V560041,0.0,0. NO OPINION,171,False
+anes,anes5660,1956-60,foreign_aid,1,V560041,1.0,1. AGREE STRONGLY,263,True
+anes,anes5660,1956-60,foreign_aid,1,V560041,2.0,2. AGREE BUT NOT VERY STRONGLY,276,True
+anes,anes5660,1956-60,foreign_aid,1,V560041,3.0,"3. NOT SURE, IT DEPENDS",201,True
+anes,anes5660,1956-60,foreign_aid,1,V560041,4.0,4. DISAGREE BUT NOT VERY STRONGLY,118,True
+anes,anes5660,1956-60,foreign_aid,1,V560041,5.0,5. DISAGREE STRONGLY,192,True
+anes,anes5660,1956-60,foreign_aid,1,V560041,8.0,8. DK,10,False
+anes,anes5660,1956-60,foreign_aid,1,V560041,9.0,9. NA,283,False
+anes,anes5660,1956-60,foreign_aid,2,V580327,1.0,1. AGREE STRONGLY,383,True
+anes,anes5660,1956-60,foreign_aid,2,V580327,2.0,2. AGREE BUT NOT VERY STRONGLY,362,True
+anes,anes5660,1956-60,foreign_aid,2,V580327,3.0,3. NOT SURE,180,True
+anes,anes5660,1956-60,foreign_aid,2,V580327,4.0,4. DISAGREE BUT NOT VERY STRONGLY,89,True
+anes,anes5660,1956-60,foreign_aid,2,V580327,5.0,5. DISAGREE STRONGLY,183,True
+anes,anes5660,1956-60,foreign_aid,2,V580327,7.0,7. NO OPINION,189,False
+anes,anes5660,1956-60,foreign_aid,2,V580327,8.0,8. DK,18,False
+anes,anes5660,1956-60,foreign_aid,2,V580327,9.0,9. NA,110,False
+anes,anes5660,1956-60,foreign_aid,3,V600626,0.0,0. NO OPINION,172,False
+anes,anes5660,1956-60,foreign_aid,3,V600626,1.0,1. AGREE STRONGLY,430,True
+anes,anes5660,1956-60,foreign_aid,3,V600626,2.0,2. AGREE BUT NOT VERY STRONGLY,326,True
+anes,anes5660,1956-60,foreign_aid,3,V600626,3.0,3. NOT SURE,200,True
+anes,anes5660,1956-60,foreign_aid,3,V600626,4.0,4. DISAGREE BUT NOT VERY STRONGLY,90,True
+anes,anes5660,1956-60,foreign_aid,3,V600626,5.0,5. DISAGREE STRONGLY,195,True
+anes,anes5660,1956-60,foreign_aid,3,V600626,8.0,8. DK,18,False
+anes,anes5660,1956-60,foreign_aid,3,V600626,9.0,9. NA,83,False
+anes,anes5660,1956-60,govt_housing,1,V560059,0.0,0. NO OPINION,306,False
+anes,anes5660,1956-60,govt_housing,1,V560059,1.0,1. AGREE STRONGLY,382,True
+anes,anes5660,1956-60,govt_housing,1,V560059,2.0,2. AGREE BUT NOT VERY STRONGLY,145,True
+anes,anes5660,1956-60,govt_housing,1,V560059,3.0,"3. NOT SURE, IT DEPENDS",88,True
+anes,anes5660,1956-60,govt_housing,1,V560059,4.0,4. DISAGREE BUT NOT VERY STRONGLY,96,True
+anes,anes5660,1956-60,govt_housing,1,V560059,5.0,5. DISAGREE STRONGLY,194,True
+anes,anes5660,1956-60,govt_housing,1,V560059,8.0,8. DK,20,False
+anes,anes5660,1956-60,govt_housing,1,V560059,9.0,9. NA,283,False
+anes,anes5660,1956-60,govt_housing,2,V580319,1.0,1. AGREE STRONGLY,454,True
+anes,anes5660,1956-60,govt_housing,2,V580319,2.0,2. AGREE BUT NOT VERY STRONGLY,184,True
+anes,anes5660,1956-60,govt_housing,2,V580319,3.0,3. NOT SURE,97,True
+anes,anes5660,1956-60,govt_housing,2,V580319,4.0,4. DISAGREE BUT NOT VERY STRONGLY,115,True
+anes,anes5660,1956-60,govt_housing,2,V580319,5.0,5. DISAGREE STRONGLY,203,True
+anes,anes5660,1956-60,govt_housing,2,V580319,7.0,7. NO OPINION,333,False
+anes,anes5660,1956-60,govt_housing,2,V580319,8.0,8. DK,17,False
+anes,anes5660,1956-60,govt_housing,2,V580319,9.0,9. NA,111,False
+anes,anes5660,1956-60,govt_housing,3,V600618,0.0,0. NO OPINION,290,False
+anes,anes5660,1956-60,govt_housing,3,V600618,1.0,1. AGREE STRONGLY,540,True
+anes,anes5660,1956-60,govt_housing,3,V600618,2.0,2. AGREE BUT NOT VERY STRONGLY,177,True
+anes,anes5660,1956-60,govt_housing,3,V600618,3.0,3. NOT SURE,95,True
+anes,anes5660,1956-60,govt_housing,3,V600618,4.0,4. DISAGREE BUT NOT VERY STRONGLY,93,True
+anes,anes5660,1956-60,govt_housing,3,V600618,5.0,5. DISAGREE STRONGLY,229,True
+anes,anes5660,1956-60,govt_housing,3,V600618,8.0,8. DK,13,False
+anes,anes5660,1956-60,govt_housing,3,V600618,9.0,9. NA,77,False
+anes,anes5660,1956-60,fepc_jobs,1,V560044,0.0,0. NO OPINION,120,False
+anes,anes5660,1956-60,fepc_jobs,1,V560044,1.0,1. AGREE STRONGLY,550,True
+anes,anes5660,1956-60,fepc_jobs,1,V560044,2.0,2. AGREE BUT NOT VERY STRONGLY,223,True
+anes,anes5660,1956-60,fepc_jobs,1,V560044,3.0,"3. NOT SURE, IT DEPENDS",80,True
+anes,anes5660,1956-60,fepc_jobs,1,V560044,4.0,4. DISAGREE BUT NOT VERY STRONGLY,84,True
+anes,anes5660,1956-60,fepc_jobs,1,V560044,5.0,5. DISAGREE STRONGLY,154,True
+anes,anes5660,1956-60,fepc_jobs,1,V560044,8.0,8. DK,21,False
+anes,anes5660,1956-60,fepc_jobs,1,V560044,9.0,9. NA,282,False
+anes,anes5660,1956-60,fepc_jobs,2,V580329,1.0,1. AGREE STRONGLY,674,True
+anes,anes5660,1956-60,fepc_jobs,2,V580329,2.0,"2. AGREE, BUT NOT VERY STRONGLY",236,True
+anes,anes5660,1956-60,fepc_jobs,2,V580329,3.0,3. NOT SURE,76,True
+anes,anes5660,1956-60,fepc_jobs,2,V580329,4.0,4. DISAGREE BUT NOT VERY STRONGLY,78,True
+anes,anes5660,1956-60,fepc_jobs,2,V580329,5.0,5. DISAGREE STRONGLY,181,True
+anes,anes5660,1956-60,fepc_jobs,2,V580329,7.0,7. NO OPINION,142,False
+anes,anes5660,1956-60,fepc_jobs,2,V580329,8.0,8. DK,15,False
+anes,anes5660,1956-60,fepc_jobs,2,V580329,9.0,9. NA,112,False
+anes,anes5660,1956-60,fepc_jobs,3,V600628,0.0,0. NO OPINION,138,False
+anes,anes5660,1956-60,fepc_jobs,3,V600628,1.0,1. AGREE STRONGLY,687,True
+anes,anes5660,1956-60,fepc_jobs,3,V600628,2.0,2. AGREE BUT NOT VERY STRONGLY,251,True
+anes,anes5660,1956-60,fepc_jobs,3,V600628,3.0,3. NOT SURE,97,True
+anes,anes5660,1956-60,fepc_jobs,3,V600628,4.0,4. DISAGREE BUT NOT VERY STRONGLY,58,True
+anes,anes5660,1956-60,fepc_jobs,3,V600628,5.0,5. DISAGREE STRONGLY,179,True
+anes,anes5660,1956-60,fepc_jobs,3,V600628,8.0,8. DK,24,False
+anes,anes5660,1956-60,fepc_jobs,3,V600628,9.0,9. NA,80,False
+anes,anes5660,1956-60,school_integ,1,V560074,0.0,0. NO OPINION,115,False
+anes,anes5660,1956-60,school_integ,1,V560074,1.0,1. AGREE STRONGLY,425,True
+anes,anes5660,1956-60,school_integ,1,V560074,2.0,2. AGREE BUT NOT VERY STRONGLY,103,True
+anes,anes5660,1956-60,school_integ,1,V560074,3.0,"3. NOT SURE, IT DEPENDS",79,True
+anes,anes5660,1956-60,school_integ,1,V560074,4.0,4. DISAGREE BUT NOT VERY STRONGLY,114,True
+anes,anes5660,1956-60,school_integ,1,V560074,5.0,5. DISAGREE STRONGLY,377,True
+anes,anes5660,1956-60,school_integ,1,V560074,8.0,8. DK,15,False
+anes,anes5660,1956-60,school_integ,1,V560074,9.0,9. NA,286,False
+anes,anes5660,1956-60,school_integ,2,V580333,1.0,1. AGREE STRONGLY,496,True
+anes,anes5660,1956-60,school_integ,2,V580333,2.0,2. AGREE BUT NOT VERY STRONGLY,111,True
+anes,anes5660,1956-60,school_integ,2,V580333,3.0,3. NOT SURE,76,True
+anes,anes5660,1956-60,school_integ,2,V580333,4.0,4. DISAGREE BUT NOT VERY STRONGLY,109,True
+anes,anes5660,1956-60,school_integ,2,V580333,5.0,5. DISAGREE STRONGLY,479,True
+anes,anes5660,1956-60,school_integ,2,V580333,7.0,7. NO OPINION,106,False
+anes,anes5660,1956-60,school_integ,2,V580333,8.0,8. DK,22,False
+anes,anes5660,1956-60,school_integ,2,V580333,9.0,9. NA,115,False
+anes,anes5660,1956-60,school_integ,3,V600636,0.0,0. NO OPINION,152,False
+anes,anes5660,1956-60,school_integ,3,V600636,1.0,1. AGREE STRONGLY,485,True
+anes,anes5660,1956-60,school_integ,3,V600636,2.0,2. AGREE BUT NOT VERY STRONGLY,100,True
+anes,anes5660,1956-60,school_integ,3,V600636,3.0,3. NOT SURE,76,True
+anes,anes5660,1956-60,school_integ,3,V600636,4.0,4. DISAGREE BUT NOT VERY STRONGLY,122,True
+anes,anes5660,1956-60,school_integ,3,V600636,5.0,5. DISAGREE STRONGLY,470,True
+anes,anes5660,1956-60,school_integ,3,V600636,8.0,8. DK,33,False
+anes,anes5660,1956-60,school_integ,3,V600636,9.0,9. NA,76,False
+anes,anes5660,1956-60,mil_communism,1,V560056,0.0,0. NO OPINION,207,False
+anes,anes5660,1956-60,mil_communism,1,V560056,1.0,1. AGREE STRONGLY,490,True
+anes,anes5660,1956-60,mil_communism,1,V560056,2.0,2. AGREE BUT NOT VERY STRONGLY,235,True
+anes,anes5660,1956-60,mil_communism,1,V560056,3.0,"3. NOT SURE, IT DEPENDS",114,True
+anes,anes5660,1956-60,mil_communism,1,V560056,4.0,4. DISAGREE BUT NOT VERY STRONGLY,69,True
+anes,anes5660,1956-60,mil_communism,1,V560056,5.0,5. DISAGREE STRONGLY,95,True
+anes,anes5660,1956-60,mil_communism,1,V560056,8.0,8. DK,23,False
+anes,anes5660,1956-60,mil_communism,1,V560056,9.0,9. NA,281,False
+anes,anes5660,1956-60,mil_communism,2,V580331,1.0,1. AGREE STRONGLY,632,True
+anes,anes5660,1956-60,mil_communism,2,V580331,2.0,2. AGREE BUT NOT VERY STRONGLY,273,True
+anes,anes5660,1956-60,mil_communism,2,V580331,3.0,3. NOT SURE,92,True
+anes,anes5660,1956-60,mil_communism,2,V580331,4.0,4. DISAGREE BUT NOT VERY STRONGLY,56,True
+anes,anes5660,1956-60,mil_communism,2,V580331,5.0,5. DISAGREE STRONGLY,95,True
+anes,anes5660,1956-60,mil_communism,2,V580331,7.0,7. NO OPINION,236,False
+anes,anes5660,1956-60,mil_communism,2,V580331,8.0,8. DK,19,False
+anes,anes5660,1956-60,mil_communism,2,V580331,9.0,9. NA,111,False
+anes,anes5660,1956-60,mil_communism,3,V600630,0.0,0. NO OPINION,199,False
+anes,anes5660,1956-60,mil_communism,3,V600630,1.0,1. AGREE STRONGLY,749,True
+anes,anes5660,1956-60,mil_communism,3,V600630,2.0,2. AGREE BUT NOT VERY STRONGLY,220,True
+anes,anes5660,1956-60,mil_communism,3,V600630,3.0,3. NOT SURE,88,True
+anes,anes5660,1956-60,mil_communism,3,V600630,4.0,4. DISAGREE BUT NOT VERY STRONGLY,55,True
+anes,anes5660,1956-60,mil_communism,3,V600630,5.0,5. DISAGREE STRONGLY,100,True
+anes,anes5660,1956-60,mil_communism,3,V600630,8.0,8. DK,24,False
+anes,anes5660,1956-60,mil_communism,3,V600630,9.0,9. NA,79,False
+anes,anes5660,1956-60,partyid,1,V560088,0.0,0. STRONG DEMOCRAT,261,True
+anes,anes5660,1956-60,partyid,1,V560088,1.0,1. NOT VERY STRONG DEMOCRAT,279,True
+anes,anes5660,1956-60,partyid,1,V560088,2.0,"2. INDEPENDENT CLOSER TO DEMOCRATS ('YES,",82,True
+anes,anes5660,1956-60,partyid,1,V560088,3.0,"3. INDEPENDENT ('NO, NEITHER' OR 'DK' TO",104,True
+anes,anes5660,1956-60,partyid,1,V560088,4.0,"4. INDEPENDENT CLOSER TO REPS ('YES, REPU",104,True
+anes,anes5660,1956-60,partyid,1,V560088,5.0,5. NOT VERY STRONG REPUBLICAN,178,True
+anes,anes5660,1956-60,partyid,1,V560088,6.0,6. STRONG REPUBLICAN,186,True
+anes,anes5660,1956-60,partyid,1,V560088,7.0,"7. OTHER, MINOR PARTY AND REFUSED TO SAY",3,False
+anes,anes5660,1956-60,partyid,1,V560088,8.0,8. APOLITICAL  (DK TO Q,40,False
+anes,anes5660,1956-60,partyid,1,V560088,9.0,9. NA,277,False
+anes,anes5660,1956-60,partyid,2,V580360,0.0,0. STRONG DEMOCRAT,364,True
+anes,anes5660,1956-60,partyid,2,V580360,1.0,1. NOT VERY STRONG DEMOCRAT,315,True
+anes,anes5660,1956-60,partyid,2,V580360,2.0,2. INDEPENDENT CLOSER TO DEMOCRATS,89,True
+anes,anes5660,1956-60,partyid,2,V580360,3.0,3. INDEPENDENT,99,True
+anes,anes5660,1956-60,partyid,2,V580360,4.0,4. INDEPENDENT CLOSER TO REPUBLICANS,76,True
+anes,anes5660,1956-60,partyid,2,V580360,5.0,5. NOT VERY STRONG REPUBLICAN,232,True
+anes,anes5660,1956-60,partyid,2,V580360,6.0,6. STRONG REPUBLICAN,174,True
+anes,anes5660,1956-60,partyid,2,V580360,7.0,"7. OTHER, MINOR PARTY, OR REFUSED TO SAY",4,False
+anes,anes5660,1956-60,partyid,2,V580360,8.0,8. APOLITICAL,52,False
+anes,anes5660,1956-60,partyid,2,V580360,9.0,9. NA,109,False
+anes,anes5660,1956-60,partyid,3,V600657,0.0,0. STRONG DEMOCRAT,358,True
+anes,anes5660,1956-60,partyid,3,V600657,1.0,1. NOT VERY STRONG DEMOCRAT,360,True
+anes,anes5660,1956-60,partyid,3,V600657,2.0,2. INDEPENDENT CLOSER TO DEMOCRATS,80,True
+anes,anes5660,1956-60,partyid,3,V600657,3.0,"3. INDEPENDENT  ('NO, NEITHER' OR 'DK' TO",130,True
+anes,anes5660,1956-60,partyid,3,V600657,4.0,4. INDEPENDENT CLOSER TO REPUBLICANS,107,True
+anes,anes5660,1956-60,partyid,3,V600657,5.0,5. NOT VERY STRONG REPUBLICAN,212,True
+anes,anes5660,1956-60,partyid,3,V600657,6.0,6. STRONG REPUBLICAN,201,True
+anes,anes5660,1956-60,partyid,3,V600657,7.0,"7. OTHER, MINOR PARTY OR REFUSED TO SAY",1,False
+anes,anes5660,1956-60,partyid,3,V600657,8.0,8. APOLITICAL,29,False
+anes,anes5660,1956-60,partyid,3,V600657,9.0,9. NA,36,False
+anes,anes7276,1972-76,partyid,1,V720140,0.0,0. STRONG DEMOCRAT               5,397,True
+anes,anes7276,1972-76,partyid,1,V720140,1.0,1. WEAK DEMOCRAT                 5,692,True
+anes,anes7276,1972-76,partyid,1,V720140,2.0,2. INDEPENDENT-DEMOCRAT          2,299,True
+anes,anes7276,1972-76,partyid,1,V720140,3.0,3. INDEPENDENT-INDEPENDENT       2,354,True
+anes,anes7276,1972-76,partyid,1,V720140,4.0,4. INDEPENDENT-REPUBLICAN        2,282,True
+anes,anes7276,1972-76,partyid,1,V720140,5.0,5. WEAK REPUBLICAN               1,354,True
+anes,anes7276,1972-76,partyid,1,V720140,6.0,6. STRONG REPUBLICAN             1,278,True
+anes,anes7276,1972-76,partyid,1,V720140,7.0,"7. OTHER, MINOR PARTY,           4",8,False
+anes,anes7276,1972-76,partyid,1,V720140,8.0,8. APOLITICAL                    3,38,False
+anes,anes7276,1972-76,partyid,1,V720140,9.0,"9. NA, DK                        8",1753,False
+anes,anes7276,1972-76,partyid,2,V742204,0.0,0. STRONG DEMOCRAT               5,377,True
+anes,anes7276,1972-76,partyid,2,V742204,1.0,1. WEAK DEMOCRAT                 5,443,True
+anes,anes7276,1972-76,partyid,2,V742204,2.0,2. INDEPENDENT-DEMOCRAT          2,283,True
+anes,anes7276,1972-76,partyid,2,V742204,3.0,3. INDEPENDENT-INDEPENDENT       2,287,True
+anes,anes7276,1972-76,partyid,2,V742204,4.0,4. INDEPENDENT-REPUBLICAN        2,189,True
+anes,anes7276,1972-76,partyid,2,V742204,5.0,5. WEAK REPUBLICAN               1,279,True
+anes,anes7276,1972-76,partyid,2,V742204,6.0,6. STRONG REPUBLICAN             1,190,True
+anes,anes7276,1972-76,partyid,2,V742204,7.0,"7. OTHER, MINOR PARTY,",7,False
+anes,anes7276,1972-76,partyid,2,V742204,8.0,8. APOLITICAL                    3,41,False
+anes,anes7276,1972-76,partyid,2,V742204,9.0,"9. NA, DK                        8",2359,False
+anes,anes7276,1972-76,partyid,3,V763174,0.0,0. STRONG DEMOCRAT               5,439,True
+anes,anes7276,1972-76,partyid,3,V763174,1.0,1. WEAK DEMOCRAT                 5,697,True
+anes,anes7276,1972-76,partyid,3,V763174,2.0,2. INDEPENDENT-DEMOCRAT          2,343,True
+anes,anes7276,1972-76,partyid,3,V763174,3.0,3. INDEPENDENT-INDEPENDENT       2,400,True
+anes,anes7276,1972-76,partyid,3,V763174,4.0,4. INDEPENDENT-REPUBLICAN        2,312,True
+anes,anes7276,1972-76,partyid,3,V763174,5.0,5. WEAK REPUBLICAN               1,421,True
+anes,anes7276,1972-76,partyid,3,V763174,6.0,6. STRONG REPUBLICAN             1,247,True
+anes,anes7276,1972-76,partyid,3,V763174,7.0,"7. OTHER, MINOR PARTY,",11,False
+anes,anes7276,1972-76,partyid,3,V763174,8.0,8. APOLITICAL                    3,24,False
+anes,anes7276,1972-76,partyid,3,V763174,9.0,"9. NA, DK                        8",1561,False
+anes,anes7276,1972-76,guar_jobs,1,V720172,0.0,0. HAVEN'T THOUGHT MUCH ABOUT IT; OR FORM,3261,False
+anes,anes7276,1972-76,guar_jobs,1,V720172,1.0,1. GOVERNMENT SEE TO JOB AND GOOD STANDAR,186,True
+anes,anes7276,1972-76,guar_jobs,1,V720172,2.0,,79,True
+anes,anes7276,1972-76,guar_jobs,1,V720172,3.0,,109,True
+anes,anes7276,1972-76,guar_jobs,1,V720172,4.0,,272,True
+anes,anes7276,1972-76,guar_jobs,1,V720172,5.0,,169,True
+anes,anes7276,1972-76,guar_jobs,1,V720172,6.0,,94,True
+anes,anes7276,1972-76,guar_jobs,1,V720172,7.0,7. GOVERNMENT LET EACH PERSON GET AHEAD O,263,True
+anes,anes7276,1972-76,guar_jobs,1,V720172,8.0,8. DK,12,False
+anes,anes7276,1972-76,guar_jobs,1,V720172,9.0,9. NA,10,False
+anes,anes7276,1972-76,guar_jobs,2,V742265,0.0,0. INAP,2636,False
+anes,anes7276,1972-76,guar_jobs,2,V742265,1.0,1. GOVERNMENT SEE TO JOB AND GOOD LIVING,230,True
+anes,anes7276,1972-76,guar_jobs,2,V742265,2.0,,103,True
+anes,anes7276,1972-76,guar_jobs,2,V742265,3.0,,185,True
+anes,anes7276,1972-76,guar_jobs,2,V742265,4.0,,444,True
+anes,anes7276,1972-76,guar_jobs,2,V742265,5.0,,283,True
+anes,anes7276,1972-76,guar_jobs,2,V742265,6.0,,191,True
+anes,anes7276,1972-76,guar_jobs,2,V742265,7.0,7. GOVERNMENT LET EACH PERSON GET AHEAD O,328,True
+anes,anes7276,1972-76,guar_jobs,2,V742265,8.0,8. DK,40,False
+anes,anes7276,1972-76,guar_jobs,2,V742265,9.0,9. NA,15,False
+anes,anes7276,1972-76,guar_jobs,3,V763241,0.0,0. INAP,2043,False
+anes,anes7276,1972-76,guar_jobs,3,V763241,1.0,1. GOVERNMENT SEE TO JOB AND GOOD STANDAR,291,True
+anes,anes7276,1972-76,guar_jobs,3,V763241,2.0,,158,True
+anes,anes7276,1972-76,guar_jobs,3,V763241,3.0,,248,True
+anes,anes7276,1972-76,guar_jobs,3,V763241,4.0,,513,True
+anes,anes7276,1972-76,guar_jobs,3,V763241,5.0,,329,True
+anes,anes7276,1972-76,guar_jobs,3,V763241,6.0,,308,True
+anes,anes7276,1972-76,guar_jobs,3,V763241,7.0,7. GOVERNMENT LET EACH PERSON GET AHEAD O,494,True
+anes,anes7276,1972-76,guar_jobs,3,V763241,8.0,8. DK,51,False
+anes,anes7276,1972-76,guar_jobs,3,V763241,9.0,9. NA,20,False
+anes,anes0809,2008-09,partyid,1,DER08W1,-7.0,-7. No answer,8,False
+anes,anes0809,2008-09,partyid,1,DER08W1,-6.0,"-6. Not asked, unit non-response",2553,False
+anes,anes0809,2008-09,partyid,1,DER08W1,-5.0,"-5. Not asked, terminated",63,False
+anes,anes0809,2008-09,partyid,1,DER08W1,-4.0,"-4. Error, see documentation",2,False
+anes,anes0809,2008-09,partyid,1,DER08W1,0.0,0. Strong Democrat,327,True
+anes,anes0809,2008-09,partyid,1,DER08W1,1.0,1. Not very strong Democrat,240,True
+anes,anes0809,2008-09,partyid,1,DER08W1,2.0,2. Independent Democrat,172,True
+anes,anes0809,2008-09,partyid,1,DER08W1,3.0,3. Independent-Independent,200,True
+anes,anes0809,2008-09,partyid,1,DER08W1,4.0,4. Independent Republican,149,True
+anes,anes0809,2008-09,partyid,1,DER08W1,5.0,5. Not very strong Republican,249,True
+anes,anes0809,2008-09,partyid,1,DER08W1,6.0,6. Strong Republican,277,True
+anes,anes0809,2008-09,partyid,2,DER08W10,-7.0,-7. No answer,2,False
+anes,anes0809,2008-09,partyid,2,DER08W10,-6.0,"-6. Not asked, unit non-response",1513,False
+anes,anes0809,2008-09,partyid,2,DER08W10,-5.0,"-5. Not asked, terminated",34,False
+anes,anes0809,2008-09,partyid,2,DER08W10,0.0,0. Strong Democrat,597,True
+anes,anes0809,2008-09,partyid,2,DER08W10,1.0,1. Not very strong Democrat,405,True
+anes,anes0809,2008-09,partyid,2,DER08W10,2.0,2. Independent Democrat,257,True
+anes,anes0809,2008-09,partyid,2,DER08W10,3.0,3. Independent-Independent,330,True
+anes,anes0809,2008-09,partyid,2,DER08W10,4.0,4. Independent Republican,252,True
+anes,anes0809,2008-09,partyid,2,DER08W10,5.0,5. Not very strong Republican,412,True
+anes,anes0809,2008-09,partyid,2,DER08W10,6.0,6. Strong Republican,438,True
+anes,anes0809,2008-09,partyid,3,DER08W19,-7.0,-7. No answer,2,False
+anes,anes0809,2008-09,partyid,3,DER08W19,-6.0,"-6. Not asked, unit non-response",1843,False
+anes,anes0809,2008-09,partyid,3,DER08W19,-5.0,"-5. Not asked, terminated",8,False
+anes,anes0809,2008-09,partyid,3,DER08W19,0.0,0. Strong Democrat,521,True
+anes,anes0809,2008-09,partyid,3,DER08W19,1.0,1. Not very strong Democrat,368,True
+anes,anes0809,2008-09,partyid,3,DER08W19,2.0,2. Independent Democrat,252,True
+anes,anes0809,2008-09,partyid,3,DER08W19,3.0,3. Independent-Independent,263,True
+anes,anes0809,2008-09,partyid,3,DER08W19,4.0,4. Independent Republican,246,True
+anes,anes0809,2008-09,partyid,3,DER08W19,5.0,5. Not very strong Republican,383,True
+anes,anes0809,2008-09,partyid,3,DER08W19,6.0,6. Strong Republican,354,True
+anes,anes0809,2008-09,libcon,1,DER09W1,-7.0,-7. No answer,9,False
+anes,anes0809,2008-09,libcon,1,DER09W1,-6.0,"-6. Not asked, unit non-response",2553,False
+anes,anes0809,2008-09,libcon,1,DER09W1,-5.0,"-5. Not asked, terminated",63,False
+anes,anes0809,2008-09,libcon,1,DER09W1,-4.0,"-4. Error, see documentation",2,False
+anes,anes0809,2008-09,libcon,1,DER09W1,1.0,1. Extremely Liberal,117,True
+anes,anes0809,2008-09,libcon,1,DER09W1,2.0,2. Liberal,238,True
+anes,anes0809,2008-09,libcon,1,DER09W1,3.0,3. Slightly Liberal,181,True
+anes,anes0809,2008-09,libcon,1,DER09W1,4.0,4. Moderate,354,True
+anes,anes0809,2008-09,libcon,1,DER09W1,5.0,5. Slightly Conservative,139,True
+anes,anes0809,2008-09,libcon,1,DER09W1,6.0,6. Conservative,386,True
+anes,anes0809,2008-09,libcon,1,DER09W1,7.0,7. Extremely Conservative,198,True
+anes,anes0809,2008-09,libcon,2,DER09W6,-7.0,-7. No answer,2,False
+anes,anes0809,2008-09,libcon,2,DER09W6,-6.0,"-6. Not asked, unit non-response",2760,False
+anes,anes0809,2008-09,libcon,2,DER09W6,-5.0,"-5. Not asked, terminated",60,False
+anes,anes0809,2008-09,libcon,2,DER09W6,1.0,1. Extremely Liberal,117,True
+anes,anes0809,2008-09,libcon,2,DER09W6,2.0,2. Liberal,184,True
+anes,anes0809,2008-09,libcon,2,DER09W6,3.0,3. Slightly Liberal,163,True
+anes,anes0809,2008-09,libcon,2,DER09W6,4.0,4. Moderate,307,True
+anes,anes0809,2008-09,libcon,2,DER09W6,5.0,5. Slightly Conservative,167,True
+anes,anes0809,2008-09,libcon,2,DER09W6,6.0,6. Conservative,309,True
+anes,anes0809,2008-09,libcon,2,DER09W6,7.0,7. Extremely Conservative,171,True
+anes,anes0809,2008-09,libcon,3,DER09W11,-7.0,-7. No answer,1,False
+anes,anes0809,2008-09,libcon,3,DER09W11,-6.0,"-6. Not asked, unit non-response",1487,False
+anes,anes0809,2008-09,libcon,3,DER09W11,-5.0,"-5. Not asked, terminated",88,False
+anes,anes0809,2008-09,libcon,3,DER09W11,1.0,1. Extremely Liberal,212,True
+anes,anes0809,2008-09,libcon,3,DER09W11,2.0,2. Liberal,414,True
+anes,anes0809,2008-09,libcon,3,DER09W11,3.0,3. Slightly Liberal,272,True
+anes,anes0809,2008-09,libcon,3,DER09W11,4.0,4. Moderate,484,True
+anes,anes0809,2008-09,libcon,3,DER09W11,5.0,5. Slightly Conservative,247,True
+anes,anes0809,2008-09,libcon,3,DER09W11,6.0,6. Conservative,651,True
+anes,anes0809,2008-09,libcon,3,DER09W11,7.0,7. Extremely Conservative,384,True
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,-7.0,-7. No answer,9,False
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,-6.0,"-6. Not asked, unit non-response",2553,False
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,-5.0,"-5. Not asked, terminated",63,False
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,-4.0,"-4. Error, see documentation",2,False
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,1.0,1. Extremely Liberal,117,True
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,2.0,2. Liberal,238,True
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,3.0,3. Slightly Liberal,181,True
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,4.0,4. Moderate,354,True
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,5.0,5. Slightly Conservative,139,True
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,6.0,6. Conservative,386,True
+anes,anes0809_monthly,Liberal,libcon,1,DER09W1,7.0,7. Extremely Conservative,198,True
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,-7.0,-7. No answer,10,False
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,-6.0,"-6. Not asked, unit non-response",2676,False
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,-5.0,"-5. Not asked, terminated",108,False
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,1.0,1. Extremely Liberal,109,True
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,2.0,2. Liberal,220,True
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,3.0,3. Slightly Liberal,162,True
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,4.0,4. Moderate,309,True
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,5.0,5. Slightly Conservative,162,True
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,6.0,6. Conservative,298,True
+anes,anes0809_monthly,Liberal,libcon,2,DER09W2,7.0,7. Extremely Conservative,186,True
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,-7.0,-7. No answer,2,False
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,-6.0,"-6. Not asked, unit non-response",2760,False
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,-5.0,"-5. Not asked, terminated",60,False
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,1.0,1. Extremely Liberal,117,True
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,2.0,2. Liberal,184,True
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,3.0,3. Slightly Liberal,163,True
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,4.0,4. Moderate,307,True
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,5.0,5. Slightly Conservative,167,True
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,6.0,6. Conservative,309,True
+anes,anes0809_monthly,Liberal,libcon,6,DER09W6,7.0,7. Extremely Conservative,171,True
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,-7.0,-7. No answer,4,False
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,-6.0,"-6. Not asked, unit non-response",1514,False
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,-5.0,"-5. Not asked, terminated",35,False
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,1.0,1. Extremely Liberal,214,True
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,2.0,2. Liberal,411,True
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,3.0,3. Slightly Liberal,279,True
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,4.0,4. Moderate,580,True
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,5.0,5. Slightly Conservative,228,True
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,6.0,6. Conservative,647,True
+anes,anes0809_monthly,Liberal,libcon,10,DER09W10,7.0,7. Extremely Conservative,328,True
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,-7.0,-7. No answer,1,False
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,-6.0,"-6. Not asked, unit non-response",1487,False
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,-5.0,"-5. Not asked, terminated",88,False
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,1.0,1. Extremely Liberal,212,True
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,2.0,2. Liberal,414,True
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,3.0,3. Slightly Liberal,272,True
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,4.0,4. Moderate,484,True
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,5.0,5. Slightly Conservative,247,True
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,6.0,6. Conservative,651,True
+anes,anes0809_monthly,Liberal,libcon,11,DER09W11,7.0,7. Extremely Conservative,384,True
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,-7.0,-7. No answer,8,False
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,-6.0,"-6. Not asked, unit non-response",2553,False
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,-5.0,"-5. Not asked, terminated",63,False
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,-4.0,"-4. Error, see documentation",2,False
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,0.0,0. Strong Democrat,327,True
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,1.0,1. Not very strong Democrat,240,True
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,2.0,2. Independent Democrat,172,True
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,3.0,3. Independent-Independent,200,True
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,4.0,4. Independent Republican,149,True
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,5.0,5. Not very strong Republican,249,True
+anes,anes0809_monthly,Party i,partyid,1,DER08W1,6.0,6. Strong Republican,277,True
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,-7.0,-7. No answer,1,False
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,-6.0,"-6. Not asked, unit non-response",1474,False
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,-5.0,"-5. Not asked, terminated",30,False
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,0.0,0. Strong Democrat,589,True
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,1.0,1. Not very strong Democrat,390,True
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,2.0,2. Independent Democrat,278,True
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,3.0,3. Independent-Independent,334,True
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,4.0,4. Independent Republican,276,True
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,5.0,5. Not very strong Republican,379,True
+anes,anes0809_monthly,Party i,partyid,9,DER08W9,6.0,6. Strong Republican,487,True
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,-7.0,-7. No answer,2,False
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,-6.0,"-6. Not asked, unit non-response",1513,False
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,-5.0,"-5. Not asked, terminated",34,False
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,0.0,0. Strong Democrat,597,True
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,1.0,1. Not very strong Democrat,405,True
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,2.0,2. Independent Democrat,257,True
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,3.0,3. Independent-Independent,330,True
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,4.0,4. Independent Republican,252,True
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,5.0,5. Not very strong Republican,412,True
+anes,anes0809_monthly,Party i,partyid,10,DER08W10,6.0,6. Strong Republican,438,True
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,-7.0,-7. No answer,1,False
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,-6.0,"-6. Not asked, unit non-response",1487,False
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,-5.0,"-5. Not asked, terminated",88,False
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,0.0,0. Strong Democrat,685,True
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,1.0,1. Not very strong Democrat,353,True
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,2.0,2. Independent Democrat,243,True
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,3.0,3. Independent-Independent,260,True
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,4.0,4. Independent Republican,222,True
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,5.0,5. Not very strong Republican,355,True
+anes,anes0809_monthly,Party i,partyid,11,DER08W11,6.0,6. Strong Republican,546,True
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,-6.0,"-6. Not asked, unit non-response",1789,False
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,-5.0,"-5. Not asked, terminated",60,False
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,-2.0,"-2. Missing, miscellaneous nonresponse",1,False
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,0.0,0. Strong Democrat,560,True
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,1.0,1. Not very strong Democrat,357,True
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,2.0,2. Independent-Democrat,216,True
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,3.0,3. Independent-Independent,263,True
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,4.0,4. Independent-Republican,232,True
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,5.0,5. Not very strong Republican,378,True
+anes,anes0809_monthly,Party i,partyid,17,DER08W17,6.0,6. Strong Republican,384,True
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,-7.0,-7. No answer,2,False
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,-6.0,"-6. Not asked, unit non-response",1843,False
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,-5.0,"-5. Not asked, terminated",8,False
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,0.0,0. Strong Democrat,521,True
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,1.0,1. Not very strong Democrat,368,True
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,2.0,2. Independent Democrat,252,True
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,3.0,3. Independent-Independent,263,True
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,4.0,4. Independent Republican,246,True
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,5.0,5. Not very strong Republican,383,True
+anes,anes0809_monthly,Party i,partyid,19,DER08W19,6.0,6. Strong Republican,354,True

@@ -1,0 +1,7 @@
+,ideology,party id,environment,health care,Iraq troops,Iraq sent
+ideology,1.0,0.143,0.038,0.105,0.045,0.074
+party id,0.143,1.0,-0.027,-0.005,0.043,0.1
+environment,0.038,-0.027,1.0,0.315,-0.056,0.002
+health care,0.105,-0.005,0.315,1.0,-0.047,0.038
+Iraq troops,0.045,0.043,-0.056,-0.047,1.0,0.092
+Iraq sent,0.074,0.1,0.002,0.038,0.092,1.0

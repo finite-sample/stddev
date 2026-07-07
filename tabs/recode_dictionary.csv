@@ -1,0 +1,31 @@
+source,unit,item,label,wave1_var,wave2_var,wave3_var,lo,hi,pts
+gss,gss,polviews,Liberal-conservative,polviews_1,polviews_2,polviews_3,1,7,7
+gss,gss,partyid,Party identification,partyid_1,partyid_2,partyid_3,0,6,7
+gss,gss,eqwlth,Reduce income gap,eqwlth_1,eqwlth_2,eqwlth_3,1,7,7
+gss,gss,helppoor,Govt help the poor,helppoor_1,helppoor_2,helppoor_3,1,5,5
+gss,gss,helpnot,Govt do more/less,helpnot_1,helpnot_2,helpnot_3,1,5,5
+gss,gss,helpblk,Govt help Blacks,helpblk_1,helpblk_2,helpblk_3,1,5,5
+gss,gss,natfare,Spend: welfare,natfare_1,natfare_2,natfare_3,1,3,3
+gss,gss,natheal,Spend: health,natheal_1,natheal_2,natheal_3,1,3,3
+gss,gss,nateduc,Spend: education,nateduc_1,nateduc_2,nateduc_3,1,3,3
+gss,gss,natenvir,Spend: environment,natenvir_1,natenvir_2,natenvir_3,1,3,3
+gss,gss,natcrime,Spend: crime,natcrime_1,natcrime_2,natcrime_3,1,3,3
+gss,gss,natrace,Spend: Black aid,natrace_1,natrace_2,natrace_3,1,3,3
+gss,gss,abany,"Abortion, any reason",abany_1,abany_2,abany_3,1,2,2
+gss,gss,cappun,Death penalty,cappun_1,cappun_2,cappun_3,1,2,2
+gss,gss,gunlaw,Gun permits,gunlaw_1,gunlaw_2,gunlaw_3,1,2,2
+anes,anes5660,guar_employ,Govt guarantee employment,V560032,V580321,V600620,1,5,5
+anes,anes5660,isolationism,Isolationism best for US,V560035,V580323,V600622,1,5,5
+anes,anes5660,aid_education,Federal aid to education,V560053,V580325,V600624,1,5,5
+anes,anes5660,foreign_aid,Foreign economic aid,V560041,V580327,V600626,1,5,5
+anes,anes5660,govt_housing,Govt role in housing/utilities,V560059,V580319,V600618,1,5,5
+anes,anes5660,fepc_jobs,Fair employment for Black Americans,V560044,V580329,V600628,1,5,5
+anes,anes5660,school_integ,Federal school integration,V560074,V580333,V600636,1,5,5
+anes,anes5660,mil_communism,Military action vs communism,V560056,V580331,V600630,1,5,5
+anes,anes5660,partyid,Party identification,V560088,V580360,V600657,0,6,7
+anes,anes7276,partyid,Party identification,V720140,V742204,V763174,0,6,7
+anes,anes7276,guar_jobs,Govt guarantee jobs,V720172,V742265,V763241,1,7,7
+anes,anes0809,partyid,Party identification,DER08W1,DER08W10,DER08W19,0,6,7
+anes,anes0809,libcon,Liberal-conservative,DER09W1,DER09W6,DER09W11,1,7,7
+anes,anes0809_monthly,libcon,Liberal-conservative,DER09W1,…,DER09W11,1,7,7
+anes,anes0809_monthly,partyid,Party identification,DER08W1,…,DER08W19,0,6,7

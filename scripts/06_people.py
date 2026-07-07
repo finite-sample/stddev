@@ -1,99 +1,67 @@
 """
-people.py — is "being noisy" a real, predictable kind of person, and how much do you gain
+05_people.py — is "being noisy" a real, predictable kind of person, and how much do you gain
 by removing them?
 
-Three person-level questions, each benchmarked so we don't mistake mechanical effects for
-real structure:
+  A. IS "NOISY" A REAL PERSON TYPE? (monthly panel)  Split the waves into disjoint halves;
+     does half-A noisiness predict half-B noisiness — above the homogeneous null (a bounded
+     scale induces persistence on its own)? Plus the honest removal benefit (rank on half A,
+     score half B) vs the inflated in-sample trim vs the null; and a two-class mixture giving
+     the fraction in each class and each class's held-out reliability.
+  B. CONCENTRATION OF NOISE (all sources)  top-decile share of the stochastic component vs the
+     systematic component, each vs the null; and the clean (wave-2 bounce) vs standard trim.
+  C. WHO IS NOISY?  per-person noisiness vs baseline education / interest / info / age,
+     surviving a scale-position control.
 
-  A. IS "NOISY" A REAL PERSON TYPE? (monthly panel)  Split the 2008-09 panel's waves into two
-     disjoint halves; does half-A noisiness predict half-B noisiness? Raw persistence looks
-     strong, but a homogeneous null ALSO produces persistence — position on a bounded scale
-     gives mid-scale people room to wobble on every wave and pins the extremes flat on every
-     wave. So we report real persistence AGAINST the null. We also measure the honest removal
-     benefit: rank by half-A noisiness (an independent signal), drop the top k%, recompute the
-     correlation on half-B waves (vs the inflated in-sample "circular" trim and vs the null).
-
-  B. CONCENTRATION OF NOISE (all sources)  Split churn into systematic drift D = x3 - x1 and
-     reversible bounce B = x2 - (x1+x3)/2 (churn = D^2/2 + 2 B^2); top-decile share of the
-     stochastic component vs the systematic component, each vs the null.
-
-  C. WHO IS NOISY? (covariate gradient)  Relate per-person noisiness to baseline education /
-     interest / age, and check it survives controlling for scale position (a person's
-     extremity), so the gradient isn't just mid-scale people having more room to move.
-
-Writes tabs/people_*.csv and figs/people_*.png. Run after swing.py:  python3 people.py
+Writes tabs/people_*.csv and figs/people_*.png.
+Run after 02_diagnostics.py:  python3 scripts/05_people.py
 """
-import os
 import numpy as np, pandas as pd
 from scipy import stats
-import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import swing
-
-plt.rcParams.update({"font.size":11,"axes.spines.top":False,"axes.spines.right":False,
-                     "axes.grid":True,"grid.alpha":0.25,"figure.dpi":140})
-ROOT=os.path.dirname(os.path.abspath(__file__))
-OUT=os.path.join(ROOT,"tabs"); FIGS=os.path.join(ROOT,"figs")
-INK="#1a1a1a"; RED="#c0392b"; GRAY="#9a9a9a"; BLUE="#2471a3"; GREEN="#27ae60"
-
-def clean(df,cols,lo,hi):
-    s=df[cols].apply(pd.to_numeric,errors="coerce")
-    for c in cols: s.loc[(s[c]<lo)|(s[c]>hi),c]=np.nan
-    return s
-def corr(a,b): return float(np.corrcoef(a,b)[0,1])
-def spear(a,b): return float(stats.spearmanr(a,b)[0])
-def z(a): a=np.asarray(a,float); return (a-a.mean())/a.std()
+import common as C
+from common import INK, RED, GRAY, BLUE, GREEN, OUT, FIGS
 
 # ============================================================ A. monthly noise type
-MONTHLY={"libcon": ("Liberal-conservative","DER09",[1,2,6,10,11],1,7),
-         "partyid":("Party identification","DER08",[1,9,10,11,17,19],0,6)}
-
 def monthly_oos(df, item, n_null=25):
-    lab,stem,waves,lo,hi=MONTHLY[item]
+    m=C.MONTHLY[item]; lab,stem,waves,lo,hi=m["label"],m["stem"],m["waves"],m["lo"],m["hi"]
     cols=[f"{stem}W{w}" for w in waves]
-    M=clean(df,cols,lo,hi); M.columns=waves; M=M.dropna()
+    M=C.clean(df,cols,lo,hi); M.columns=waves; M=M.dropna()
     waves=list(np.array(waves)); A=waves[0::2]; B=waves[1::2]
     iA=[waves.index(a) for a in A]; iB=[waves.index(b) for b in B]
     Y=M[waves].values
     nz=lambda X:(X[:,iA].std(1,ddof=0), X[:,iB].std(1,ddof=0))
-    nA,nB=nz(Y); real_rel=spear(nA,nB)
-    v1,v2=Y[:,iB[0]],Y[:,iB[-1]]; base=corr(v1,v2)
-    draws=[swing.copula_null(Y,len(Y)) for _ in range(n_null)]     # one batch, reused
-    null_rel=float(np.mean([spear(*nz(S)) for S in draws]))
+    nA,nB=nz(Y); real_rel=C.spear(nA,nB)
+    v1,v2=Y[:,iB[0]],Y[:,iB[-1]]; base=C.corr(v1,v2)
+    draws=[C.copula_null(Y,len(Y)) for _ in range(n_null)]     # one batch, reused
+    null_rel=float(np.mean([C.spear(*nz(S)) for S in draws]))
     rows=[]
     for k in (0.10,0.20):
         keepA=nA<=np.quantile(nA,1-k); keepB=nB<=np.quantile(nB,1-k)
-        oos=corr(v1[keepA],v2[keepA])-base; circ=corr(v1[keepB],v2[keepB])-base
+        oos=C.corr(v1[keepA],v2[keepA])-base; circ=C.corr(v1[keepB],v2[keepB])-base
         ng=[]
         for S in draws:
-            sA=S[:,iA].std(1,ddof=0); s1,s2=S[:,iB[0]],S[:,iB[-1]]; sb=corr(s1,s2)
-            keep=sA<=np.quantile(sA,1-k); ng.append(corr(s1[keep],s2[keep])-sb)
+            sA=S[:,iA].std(1,ddof=0); s1,s2=S[:,iB[0]],S[:,iB[-1]]; sb=C.corr(s1,s2)
+            keep=sA<=np.quantile(sA,1-k); ng.append(C.corr(s1[keep],s2[keep])-sb)
         rows.append(dict(item=item,label=lab,k=k,N=len(M),
             real_reliability=round(real_rel,3), null_reliability=round(null_rel,3),
             base_r=round(base,3), oos_gain=round(oos,3), circular_gain=round(circ,3),
             null_oos_gain=round(float(np.mean(ng)),3)))
     return rows
 
-# ============================================================ B. concentration of noise
-def unit_panels(unit):
-    if unit=="gss": return swing.gss_unit()
-    df=swing.load_anes(unit)
-    return [(swing.ANES_UNITS[unit][0], df, swing.ANES_UNITS[unit][1])] if df is not None else []
-
 def noisiness_groups(df):
-    """The cleanest 'two kinds of people' test. Classify monthly-panel respondents into
-    noisiness quartiles using one set of waves, then read each group's over-time correlation
-    on a DISJOINT held-out set (error on both sides, no circularity). A stable attentive mass
-    shows up as high held-out r in the calm quartiles; a noisy minority as low r in the top."""
+    """The cleanest 'two kinds of people' test. Classify respondents into noisiness quartiles
+    using one set of waves, then read each group's over-time correlation on a DISJOINT held-out
+    set (error on both sides, no circularity)."""
     rows=[]
-    for item,(lab,stem,waves,lo,hi) in MONTHLY.items():
-        cols=[f"{stem}W{w}" for w in waves]; M=clean(df,cols,lo,hi); M.columns=waves; M=M.dropna()
+    for item,m in C.MONTHLY.items():
+        lab,stem,waves,lo,hi=m["label"],m["stem"],m["waves"],m["lo"],m["hi"]
+        cols=[f"{stem}W{w}" for w in waves]; M=C.clean(df,cols,lo,hi); M.columns=waves; M=M.dropna()
         waves=list(np.array(waves)); A=waves[0::2]; B=waves[1::2]; w1,w2=B[0],B[-1]
         nA=M[A].std(1,ddof=0); q=pd.qcut(nA.rank(method="first"),4,labels=["Q1_calmest","Q2","Q3","Q4_noisiest"])
-        rec=dict(item=item,label=lab,N=len(M),heldout_full=round(corr(M[w1],M[w2]),3))
+        rec=dict(item=item,label=lab,N=len(M),heldout_full=round(C.corr(M[w1],M[w2]),3))
         for g in ["Q1_calmest","Q2","Q3","Q4_noisiest"]:
-            sub=M[q==g]; rec[f"heldout_{g}"]=round(corr(sub[w1],sub[w2]),3)
-        rec["heldout_calmer_half"]=round(corr(M[nA<=nA.median()][w1],M[nA<=nA.median()][w2]),3)
+            sub=M[q==g]; rec[f"heldout_{g}"]=round(C.corr(sub[w1],sub[w2]),3)
+        rec["heldout_calmer_half"]=round(C.corr(M[nA<=nA.median()][w1],M[nA<=nA.median()][w2]),3)
         rows.append(rec)
     return rows
 
@@ -111,9 +79,8 @@ def fig_groups(grp):
     fig.tight_layout(); fig.savefig(f"{FIGS}/people_groups.png",bbox_inches="tight")
 
 def _em2(s, iters=300, floor=0.25):
-    """Two-component 1-D Gaussian mixture on per-person noisiness, by EM. Returns the noisy
-    weight, each component's mean/SD, and posterior P(noisy). Component SDs are floored at a
-    quarter scale point so the stable class cannot collapse on the coarse discrete scale."""
+    """Two-component 1-D Gaussian mixture on per-person noisiness, by EM. Component SDs are
+    floored at a quarter scale point so the stable class cannot collapse on the coarse scale."""
     s=np.asarray(s,float); s=s[np.isfinite(s)]
     o=np.argsort(s); lo=s[o[:len(s)//2]]; hi=s[o[len(s)//2:]]
     mu=np.array([lo.mean(),hi.mean()]); sd=np.array([lo.std()+1e-6,hi.std()+1e-6]); pi=np.array([.5,.5])
@@ -126,19 +93,17 @@ def _em2(s, iters=300, floor=0.25):
     return dict(pi_noisy=float(pi[1]),mu=mu,sd=np.maximum(sd,floor),post_noisy=p[1])
 
 def mixture_fit(df, item):
-    """Fit the two-class mixture for one monthly item: the fraction in the noisy class and
-    each class's reliability. Reliability is reported two ways — a model-based
-    tau^2/(tau^2+sigma_c^2), and the trustworthy held-out over-time correlation within each
-    class (classify on one wave-half, correlate on the disjoint half)."""
-    lab,stem,waves,lo,hi=MONTHLY[item]
-    cols=[f"{stem}W{w}" for w in waves]; M=clean(df,cols,lo,hi); M.columns=waves; M=M.dropna()
+    """Two-class mixture for one monthly item: fraction in the noisy class + each class's
+    reliability (model-based tau^2/(tau^2+sigma^2), and held-out over-time correlation)."""
+    m=C.MONTHLY[item]; lab,stem,waves,lo,hi=m["label"],m["stem"],m["waves"],m["lo"],m["hi"]
+    cols=[f"{stem}W{w}" for w in waves]; M=C.clean(df,cols,lo,hi); M.columns=waves; M=M.dropna()
     waves=list(np.array(waves)); A=waves[0::2]; B=waves[1::2]; w1,w2=B[0],B[-1]; T=len(waves)
     s_full=M[waves].std(1,ddof=1).values; fit=_em2(s_full)
-    sig2=fit["mu"]**2; m=M[waves].mean(1).values
-    tau2=max(m.var()-(fit["pi_noisy"]*sig2[1]+(1-fit["pi_noisy"])*sig2[0])/T, 1e-6)
+    sig2=fit["mu"]**2; mn=M[waves].mean(1).values
+    tau2=max(mn.var()-(fit["pi_noisy"]*sig2[1]+(1-fit["pi_noisy"])*sig2[0])/T, 1e-6)
     rel=tau2/(tau2+sig2)
     fa=_em2(M[A].std(1,ddof=1).values); cls=fa["post_noisy"]>0.5
-    r=lambda sel: corr(M.loc[sel,w1],M.loc[sel,w2])
+    r=lambda sel: C.corr(M.loc[sel,w1],M.loc[sel,w2])
     rec=dict(item=item,label=lab,N=len(M),pi_noisy=round(fit["pi_noisy"],3),
         reliability_stable=round(float(rel[0]),3), reliability_noisy=round(float(rel[1]),3),
         heldout_r_stable=round(r(~cls),3), heldout_r_noisy=round(r(cls),3),
@@ -163,20 +128,20 @@ def fig_mixture(plots):
                  y=1.02,fontsize=13,weight="bold")
     fig.tight_layout(); fig.savefig(f"{FIGS}/people_mixture.png",bbox_inches="tight")
 
+# ============================================================ B. concentration of noise
 def clean_removal(unit):
     """Remove the noisy 10% and recompute wave1<->wave3 correlation two ways: by wave-2 bounce
-    (a signal independent of r13 -> honest) vs by total within-person volatility (the standard
-    trim, which selects on r13 itself -> circular). The gap is the regression-to-the-mean
-    artifact. Averaged over the unit's item x panel cells."""
+    (independent of r13 -> honest) vs by total within-person volatility (the standard trim,
+    which selects on r13 itself -> circular). The gap is the regression-to-the-mean artifact."""
     rows=[]
-    for tag,df,specs in unit_panels(unit):
+    for tag,df,specs in C.unit_panels(unit):
         for sp in specs:
-            Y=swing.extract_waves(df,sp["cols"],sp["lo"],sp["hi"])
+            Y=C.extract_waves(df,sp["cols"],sp["lo"],sp["hi"])
             if Y is None: continue
-            r13=corr(Y[:,0],Y[:,2])
+            r13=C.corr(Y[:,0],Y[:,2])
             bounce=np.abs(Y[:,1]-(Y[:,0]+Y[:,2])/2); totvol=Y.std(1,ddof=0)
             kB=bounce<=np.quantile(bounce,0.90); kT=totvol<=np.quantile(totvol,0.90)
-            rows.append((r13, corr(Y[kB,0],Y[kB,2]), corr(Y[kT,0],Y[kT,2])))
+            rows.append((r13, C.corr(Y[kB,0],Y[kB,2]), C.corr(Y[kT,0],Y[kT,2])))
     if not rows: return None
     a=np.array(rows)
     return dict(source=unit, n_cells=len(rows), base_r13=round(float(a[:,0].mean()),3),
@@ -184,22 +149,22 @@ def clean_removal(unit):
         gain_remove_by_totalvol=round(float((a[:,2]-a[:,0]).mean()),3))
 
 def stochastic_systematic(unit):
-    mats=[swing.extract_waves(df,sp["cols"],sp["lo"],sp["hi"])
-          for _,df,specs in unit_panels(unit) for sp in specs]
+    mats=[C.extract_waves(df,sp["cols"],sp["lo"],sp["hi"])
+          for _,df,specs in C.unit_panels(unit) for sp in specs]
     mats=[m for m in mats if m is not None]
     if not mats: return None
     Y=np.vstack(mats)
     def top10(x): x=np.sort(x)[::-1]; return x[:max(1,len(x)//10)].sum()/x.sum() if x.sum()>0 else np.nan
-    D=Y[:,2]-Y[:,0]; B=Y[:,1]-(Y[:,0]+Y[:,2])/2
+    sysc,stoc=C.drift_bounce(Y)
     ns=[]; nsy=[]
     for _ in range(20):
-        S=swing.copula_null(Y,len(Y)); Dn=S[:,2]-S[:,0]; Bn=S[:,1]-(S[:,0]+S[:,2])/2
-        ns.append(top10(2*Bn**2)); nsy.append(top10(Dn**2/2))
+        S=C.copula_null(Y,len(Y)); sn,tn=C.drift_bounce(S)
+        ns.append(top10(tn)); nsy.append(top10(sn))
     return dict(source=unit,N=len(Y),
-        stoch_top10=round(top10(2*B**2),3), stoch_top10_null=round(float(np.mean(ns)),3),
-        stoch_excess=round(top10(2*B**2)/np.mean(ns),3),
-        syst_top10=round(top10(D**2/2),3), syst_top10_null=round(float(np.mean(nsy)),3),
-        syst_excess=round(top10(D**2/2)/np.mean(nsy),3))
+        stoch_top10=round(top10(stoc),3), stoch_top10_null=round(float(np.mean(ns)),3),
+        stoch_excess=round(top10(stoc)/np.mean(ns),3),
+        syst_top10=round(top10(sysc),3), syst_top10_null=round(float(np.mean(nsy)),3),
+        syst_excess=round(top10(sysc)/np.mean(nsy),3))
 
 # ============================================================ C. who is noisy
 def noise_and_position(df, specs):
@@ -207,7 +172,7 @@ def noise_and_position(df, specs):
     from the scale midpoint, 1=at a pole with no room to move, 0=dead center), across items."""
     Bz=[]; Pz=[]
     for sp in specs:
-        Y=clean(df,sp["cols"],sp["lo"],sp["hi"]); mid=(sp["lo"]+sp["hi"])/2; half=(sp["hi"]-sp["lo"])/2
+        Y=C.clean(df,sp["cols"],sp["lo"],sp["hi"]); mid=(sp["lo"]+sp["hi"])/2; half=(sp["hi"]-sp["lo"])/2
         b=(Y.iloc[:,1]-(Y.iloc[:,0]+Y.iloc[:,2])/2).abs()
         Bz.append(((b-b.mean())/b.std()).rename(sp["key"]))
         Pz.append(((Y.mean(1)-mid).abs()/half).rename(sp["key"]))
@@ -217,14 +182,14 @@ def noise_and_position(df, specs):
 
 def covar_gradient(unit):
     if unit=="gss":
-        df=swing.load_gss()["2006-10"]
+        df=C.load_gss()["2006-10"]
         specs=[dict(key=s,cols=[f"{s}_{w}" for w in (1,2,3)],lo=lo,hi=hi)
-               for s,(l,lo,hi) in swing.GSS_ITEMS.items()]
+               for s,(l,lo,hi) in C.GSS_ITEMS.items()]
         noise,pos=noise_and_position(df,specs)
         covs={"education (degree)":pd.to_numeric(df["degree_1"],errors="coerce"),
               "age":pd.to_numeric(df["age_1"],errors="coerce").where(lambda a:a.between(18,89))}
     elif unit=="anes7276":
-        df=swing.load_anes("anes7276"); specs=swing.ANES_UNITS["anes7276"][1]
+        df=C.load_anes("anes7276"); specs=C.ANES_UNITS["anes7276"][1]
         noise,pos=noise_and_position(df,specs)
         covs={"education":pd.to_numeric(df["V720300"],errors="coerce").where(lambda x:x<=87),
               "political interest":6-pd.to_numeric(df["V720476"],errors="coerce").where(lambda x:x.between(1,4)),
@@ -236,24 +201,23 @@ def covar_gradient(unit):
         d=pd.DataFrame({"noise":noise,"pos":pos,"cov":c}).dropna()
         if len(d)<100: continue
         d["q"]=pd.qcut(d["cov"].rank(method="first"),4,labels=["Q1","Q2","Q3","Q4"])
-        m=d.groupby("q",observed=True)["noise"].mean()
-        # partial effect of covariate on noise, controlling scale position
-        X=np.column_stack([np.ones(len(d)),z(d["cov"]),z(d["pos"])]); b,*_=np.linalg.lstsq(X,z(d["noise"].values),rcond=None)
+        mq=d.groupby("q",observed=True)["noise"].mean()
+        X=np.column_stack([np.ones(len(d)),C.z(d["cov"]),C.z(d["pos"])]); b,*_=np.linalg.lstsq(X,C.z(d["noise"].values),rcond=None)
         rows.append(dict(source=unit,covariate=name,N=len(d),
-            noise_lowQ=round(float(m.iloc[0]),3), noise_highQ=round(float(m.iloc[-1]),3),
-            low_minus_high=round(float(m.iloc[0]-m.iloc[-1]),3),
-            spearman_raw=round(spear(d["cov"],d["noise"]),3),
+            noise_lowQ=round(float(mq.iloc[0]),3), noise_highQ=round(float(mq.iloc[-1]),3),
+            low_minus_high=round(float(mq.iloc[0]-mq.iloc[-1]),3),
+            spearman_raw=round(C.spear(d["cov"],d["noise"]),3),
             beta_cov_ctrl_position=round(float(b[1]),3), beta_position=round(float(b[2]),3)))
     return rows
 
 # ============================================================ figures
 def fig_oos(oos):
-    d=pd.DataFrame(oos); items=list(MONTHLY); x=np.arange(len(items)); w=0.34
+    d=pd.DataFrame(oos); items=list(C.MONTHLY); x=np.arange(len(items)); w=0.34
     fig,ax=plt.subplots(1,2,figsize=(13,4.8))
     rl=d.drop_duplicates("item").set_index("item")
     ax[0].bar(x-w/2,[rl.loc[i,"real_reliability"] for i in items],w,color=RED,label="real data")
     ax[0].bar(x+w/2,[rl.loc[i,"null_reliability"] for i in items],w,color=GRAY,label="homogeneous null")
-    ax[0].set_xticks(x); ax[0].set_xticklabels([MONTHLY[i][0] for i in items]); ax[0].set_ylim(0,0.6)
+    ax[0].set_xticks(x); ax[0].set_xticklabels([C.MONTHLY[i]["label"] for i in items]); ax[0].set_ylim(0,0.6)
     ax[0].set_ylabel("noisiness persistence (half-A → half-B)")
     ax[0].set_title("Is 'noisy' a real type? Only above the null",fontsize=12,weight="bold",loc="left")
     ax[0].legend(fontsize=9,frameon=False); ax[0].grid(axis="x",visible=False)
@@ -261,7 +225,7 @@ def fig_oos(oos):
     ax[1].bar(x-w2,[d10.loc[i,"oos_gain"] for i in items],w2,color=RED,label="out-of-sample (honest)")
     ax[1].bar(x,[d10.loc[i,"circular_gain"] for i in items],w2,color=GRAY,label="circular (inflated)")
     ax[1].bar(x+w2,[d10.loc[i,"null_oos_gain"] for i in items],w2,color=GREEN,alpha=0.7,label="homogeneous null")
-    ax[1].set_xticks(x); ax[1].set_xticklabels([MONTHLY[i][0] for i in items]); ax[1].axhline(0,color=INK,lw=0.8)
+    ax[1].set_xticks(x); ax[1].set_xticklabels([C.MONTHLY[i]["label"] for i in items]); ax[1].axhline(0,color=INK,lw=0.8)
     ax[1].set_ylabel("gain in over-time correlation")
     ax[1].set_title("Removing the noisy 10% barely helps",fontsize=12,weight="bold",loc="left")
     ax[1].legend(fontsize=9,frameon=False); ax[1].grid(axis="x",visible=False)
@@ -283,13 +247,14 @@ def fig_covar(cov):
     fig.tight_layout(); fig.savefig(f"{FIGS}/people_covariates.png",bbox_inches="tight")
 
 def main():
-    df0809=swing.load_anes("anes0809"); oos=[]; grp=[]; mix=[]; mixplots=[]
+    np.random.seed(8675309)   # people consumes the global RNG (copula_null); fix it for reproducibility
+    df0809=C.load_anes("anes0809"); oos=[]; grp=[]; mix=[]; mixplots=[]
     if df0809 is not None:
-        for item in MONTHLY: oos+=monthly_oos(df0809,item)
+        for item in C.MONTHLY: oos+=monthly_oos(df0809,item)
         pd.DataFrame(oos).to_csv(f"{OUT}/people_oos_noise.csv",index=False)
         grp=noisiness_groups(df0809)
         pd.DataFrame(grp).to_csv(f"{OUT}/people_groups.csv",index=False)
-        for item in MONTHLY:
+        for item in C.MONTHLY:
             rec,plot=mixture_fit(df0809,item); mix.append(rec); mixplots.append(plot)
         pd.DataFrame(mix).to_csv(f"{OUT}/people_mixture.csv",index=False)
     conc=[r for u in ("anes5660","anes7276","gss","anes0809") for r in [stochastic_systematic(u)] if r]

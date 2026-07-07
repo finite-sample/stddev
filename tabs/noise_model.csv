@@ -1,0 +1,18 @@
+item,gap_months,raw_r,resid_r,iid_resid_r
+ideology,1,0.836,-0.127,-0.25
+ideology,4,0.852,-0.21,-0.25
+ideology,5,0.834,-0.23,-0.25
+ideology,8,0.833,-0.271,-0.25
+ideology,9,0.805,-0.357,-0.25
+ideology,10,0.788,-0.363,-0.25
+ideology,summary,0.307,-0.0052,"partial(1,3|2); slope/mo; n=1096"
+party id,1,0.932,-0.105,-0.2
+party id,2,0.934,-0.043,-0.2
+party id,6,0.929,-0.177,-0.2
+party id,7,0.925,-0.243,-0.2
+party id,8,0.915,-0.219,-0.2
+party id,9,0.912,-0.23,-0.2
+party id,10,0.904,-0.301,-0.2
+party id,16,0.897,-0.282,-0.2
+party id,18,0.896,-0.248,-0.2
+party id,summary,0.407,-0.0025,"partial(1,3|2); slope/mo; n=1092"

@@ -1,0 +1,3 @@
+battery,unit,N,K,mean_interitem_r,baseline,pcc_1d,pcc_2d,lift_2d,sv1_sv2
+ANES 1956,anes5660,902,8,0.114,0.694,0.774,0.842,0.068,1.12
+ANES 1972,anes7276,421,6,0.155,0.755,0.848,0.931,0.083,1.38

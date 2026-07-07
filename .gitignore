@@ -1,6 +1,9 @@
 # Raw survey data: GSS auto-downloaded; ANES zips dropped in by hand. Not redistributed.
 data/
 
+# Claude Code brainstorming artifacts (process scaffolding, not research)
+docs/superpowers/
+
 # OS / Python cruft
 .DS_Store
 __pycache__/
