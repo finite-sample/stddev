@@ -1,2 +1,2 @@
-n_items,mean_offdiag_r,mean_offdiag_r_ctrl_position,noisiness_reliability_mean,general_share_unrelated_disatt,ci_lo,ci_hi,splithalf_r,splithalf_spearman_brown,verdict
-6,0.057,0.047,0.394,0.059,0.016,0.101,0.165,0.283,"mostly issue-specific, modest general component"
+n_items,mean_offdiag_r,mean_offdiag_r_ctrl_position,noisiness_reliability_mean,mean_unrelated_raw,general_share_unrelated_disatt,ci_lo,ci_hi,splithalf_r,splithalf_spearman_brown
+6,0.06,0.047,0.391,0.028,0.065,0.022,0.115,0.17,0.291
